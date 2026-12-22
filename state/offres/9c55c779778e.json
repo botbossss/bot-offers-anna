@@ -1,0 +1,34 @@
+{
+ "titre": "Logistics Scheduler, CO OTR",
+ "entreprise": "Amazon",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://www.amazon.jobs/en/jobs/10619942/logistics-scheduler-co-otr",
+ "source": "cible:Amazon",
+ "contrat": "cdi",
+ "score": 68,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Office role in Amazon's Central Operations team supporting last-mile forecasting and scheduling across EU countries. You would run same-day and next-day forecasts, plan routes and monitor volumes. You would also report on planning accuracy and cost.",
+ "raisons": [
+  "Forecasting and planning work, close to supply planning",
+  "Entry-level requirements: analytical experience and Excel",
+  "Spanish and English at C1 are exactly your strengths"
+ ],
+ "alertes": [
+  "Fixed shifts (morning, afternoon, night or central) with rotating rest days",
+  "Listed minimum base salary is EUR 21,700",
+  "SQL or Python preferred",
+  "Contract type not stated (listed as full-time)"
+ ],
+ "verdict": "Accessible planning role with a good language fit, held back by shift work and low listed pay.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "9c55c779778e",
+ "retenue": true,
+ "telegram": "❌ échec",
+ "issue": 7
+}

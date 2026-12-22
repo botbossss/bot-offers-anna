@@ -1,0 +1,34 @@
+{
+ "titre": "Area Manager, AMZL Intra-Week Volume Planning (ID 10633225)",
+ "entreprise": "Amazon",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://www.amazon.jobs/en/jobs/10633225/area-manager-amzl-trans-vol-amzl-intra-week-volume-planning",
+ "source": "cible:Amazon",
+ "contrat": "cdi",
+ "score": 55,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Leads a team handling EU last-mile intra-week volume planning. Covers capacity management and labour allocation, works with Supply Chain on S&OP and maintains KPI reports.",
+ "raisons": [
+  "Capacity planning and S&OP content",
+  "No minimum number of years stated",
+  "Accepts experience in business analysis or operations planning"
+ ],
+ "alertes": [
+  "People-management role: you lead a team and are the escalation point",
+  "Degree list is quantitative (operations research, statistics, engineering, computer science); your business degree may not count",
+  "Advanced Excel with VBA required; SQL and Python preferred",
+  "Contract type not stated (listed as full-time)"
+ ],
+ "verdict": "Good planning content, but the team-lead role and quantitative degree requirement make it a stretch.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "0ce8e4145f53",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 18
+}

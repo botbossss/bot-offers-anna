@@ -1,0 +1,33 @@
+{
+ "titre": "Process Analyst, EU Central Operations Analytics",
+ "entreprise": "Amazon",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://www.amazon.jobs/en/jobs/10610312/process-analyst-eu-central-operations-analytics",
+ "source": "cible:Amazon",
+ "contrat": "cdi",
+ "score": 56,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Role in Amazon Logistics' EU Central Operations team focused on AI-driven automation for last-mile delivery. You would build dashboards, automated workflows and machine learning models. You would also support intra-week forecasting and capacity management.",
+ "raisons": [
+  "Supply chain analytics with forecasting and capacity work",
+  "Accepts supply chain experience and a business degree"
+ ],
+ "alertes": [
+  "Requires large-scale data tools such as Python, SQL or Tableau",
+  "Quite technical: machine learning models and data pipelines",
+  "Includes leading automation projects and mentoring",
+  "Years of experience not stated"
+ ],
+ "verdict": "Supply chain analytics that leans towards data engineering; worth it only if your Python/SQL is solid.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "cc1982d8b0a0",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 17
+}
