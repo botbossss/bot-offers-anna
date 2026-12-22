@@ -99,6 +99,12 @@
       "carrieres": "https://www.mahou-sanmiguel.com/en-gb/trabaja-con-nosotros"
     },
     {
+      "nom": "Uniqlo (Fast Retailing)",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.fastretailing.com/careers/en/"
+    },
+    {
       "nom": "ASML",
       "priorite": 2,
       "api": null,
