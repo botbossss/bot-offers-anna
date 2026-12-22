@@ -239,6 +239,13 @@ def telegram(text: str, reply_to: int | None = None) -> int | None:
             return int(((resp or {}).get("result") or {}).get("message_id") or 0) or None
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:300]
+            migre = re.search(r'"migrate_to_chat_id"\s*:\s*(-?\d+)', detail)
+            if exc.code == 400 and migre and attempt < 2:
+                # Groupe devenu supergroupe : nouvel id. On le suit pour ce passage ; le secret
+                # TELEGRAM_CHAT_ID doit être mis à jour pour les suivants.
+                print(f"⚠️  Groupe Telegram devenu supergroupe : mettre TELEGRAM_CHAT_ID = {migre[1]}")
+                os.environ["TELEGRAM_CHAT_ID"] = data["chat_id"] = migre[1]
+                continue
             if exc.code == 429 and attempt < 2:  # trop de messages : Telegram dit combien attendre
                 try:
                     wait = int(json.loads(detail)["parameters"]["retry_after"])
