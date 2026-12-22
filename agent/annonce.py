@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import os
 import sys
+import urllib.error
 from pathlib import Path
 
 from common import DRY_RUN, http_json, scrub, telegram
@@ -31,15 +32,20 @@ def epingler(message_id: int) -> None:
     try:
         http_json(f"https://api.telegram.org/bot{token}/pinChatMessage",
                   data={"chat_id": chat, "message_id": message_id, "disable_notification": True})
-    except Exception as exc:  # bot pas administrateur : l'annonce reste envoyée, simplement pas épinglée
+    except urllib.error.HTTPError as exc:  # bot pas administrateur : l'annonce reste envoyée, non épinglée
+        detail = exc.read().decode("utf-8", errors="replace")[:300]
+        print(f"⚠️  Épinglage impossible : {exc.code} {scrub(detail)}")
+    except Exception as exc:
         print(f"⚠️  Épinglage impossible : {scrub(str(exc))}")
 
 
 def main(paths: list[str]) -> int:
     echec = False
     for path in paths:
-        ids = [telegram(p) for p in parties(Path(path).read_text(encoding="utf-8"))]
-        print(f"📣 {path} : {sum(bool(i) for i in ids)}/{len(ids)} message(s) envoyé(s)")
+        ids = []
+        for n, partie in enumerate(parties(Path(path).read_text(encoding="utf-8")), 1):
+            ids.append(telegram(partie))
+            print(f"📣 {path} partie {n} : {'✅ message ' + str(ids[-1]) if ids[-1] else '❌ échec'}")
         echec |= not all(ids)
         if ids and ids[0]:
             epingler(ids[0])

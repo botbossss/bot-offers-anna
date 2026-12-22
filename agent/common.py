@@ -248,9 +248,10 @@ def telegram(text: str, reply_to: int | None = None) -> int | None:
                 continue
             print(f"⚠️  Telegram : {exc.code} {scrub(detail)}")
             return None
-        except Exception as exc:
-            print(f"⚠️  Telegram : {scrub(str(exc))}")
-            return None
+        except Exception as exc:  # coupure réseau passagère : on réessaie
+            print(f"⚠️  Telegram (tentative {attempt + 1}/3) : {scrub(str(exc))}")
+            if attempt < 2:
+                time.sleep(5 * (attempt + 1))
     return None
 
 

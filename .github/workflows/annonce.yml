@@ -30,7 +30,7 @@ jobs:
              || ! git cat-file -e "$BEFORE" 2>/dev/null; then
             files=$(git ls-files 'annonces/*.md')
           else
-            files=$(git diff --diff-filter=A --name-only "$BEFORE" "$GITHUB_SHA" -- 'annonces/*.md')
+            files=$(git diff --no-renames --diff-filter=A --name-only "$BEFORE" "$GITHUB_SHA" -- 'annonces/*.md')
           fi
           [ -z "$files" ] && { echo "Aucune nouvelle annonce."; exit 0; }
           echo "$files"
