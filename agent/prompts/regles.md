@@ -18,7 +18,7 @@
   - At equal fit, a level 1 offer scores higher than a level 2, and a level 2 higher than a level 3. A role close to these families but outside them (pure accounting, audit, sales, customer service, warehouse operations, IT): score ≤ 45, `niveau` 0.
 - Location: bonus for Madrid, Amsterdam and Rotterdam (and their metropolitan areas).
 - Seniority: ideal = graduate programme, junior or entry level, 0-2 years of experience. 3 years required: score lower and flag it. More than 3 years, or a senior / lead / manager role: `eligible` = false.
-- Languages: compare the language requirements with the profile. If the offer **requires** fluency in a language the profile does not list (or lists as "to be confirmed"), keep it but add a point of attention and lower the score by about 10. Dutch "nice to have" is not a problem.
+- Languages: compare the language requirements with the profile (fluent: English, Spanish, Portuguese; intermediate: Dutch, German, French). Spanish-speaking roles are fine. Dutch "nice to have" or "basic / intermediate Dutch" is fine: mention it as a point of attention. If the offer **requires fluent or native** Dutch (or another language she only speaks at intermediate level), keep it but flag it clearly and lower the score by about 15. Portuguese, Italian or Brazilian-market roles are a plus.
 - `eligible` = false if: out-of-scope contract (internship, working student, part-time, apprenticeship, freelance); senior role or more than 3 years of experience required; location outside Spain and the Netherlands; offer expired, closed or filled.
 - The contract type does not change the score: a junior permanent position is worth as much as a graduate programme.
 - Be demanding and honest: an 80+ must really fit.

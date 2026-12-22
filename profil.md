@@ -5,8 +5,8 @@ Read by the agents to score the offers. Keep it up to date: the more precise it 
 ## Identity
 
 - **Name**: Anna
-- **Languages**: English (fluent, bachelor taught in English). **Spanish: to be confirmed. Dutch: to be confirmed.**
-- **Right to work**: to be confirmed (EU citizen?). Until confirmed, do not reject an offer for visa reasons, but flag explicit "EU work permit required" / "no visa sponsorship" mentions as a point of attention.
+- **Languages**: **English, Portuguese and Spanish: fluent.** **Dutch, German and French: intermediate.**
+- **Nationality / right to work**: **Italian and Brazilian** citizen → as an EU citizen, free to work in Spain and the Netherlands, no visa or sponsorship needed. "EU work permit required" or "no visa sponsorship" mentions are **not** a problem.
 
 ## Search
 

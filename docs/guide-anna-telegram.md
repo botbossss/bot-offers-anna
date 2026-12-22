@@ -27,10 +27,9 @@ Every offer that matches your profile is sent to you as a **Telegram message**. 
 
 ## Step 2 — Join the "Anna – Job Alerts" group
 
-I'll send you an **invitation link** (it looks like `https://t.me/+AbCdEf123…`).
+Just **tell me once Telegram is installed**. I'll add you to the group myself, and it will simply appear in your chat list. Nothing to do on your side!
 
-1. **Tap the link** on your phone. Telegram opens automatically.
-2. Tap **Join Group**.
+If that doesn't work (it depends on your privacy settings), I'll send you an **invitation link** instead (it looks like `https://t.me/+AbCdEf123…`): **tap it**, Telegram opens, then tap **Join Group**.
 
 That's all! 🎉 You'll see the group with me and the bot inside. The bot posts there; I'm in the group too, to check that everything works and to adjust the search if needed.
 
@@ -74,7 +73,7 @@ No message = no new matching offer since the last search. An offer is only sent 
 Just write in the group (or to me), for example:
 
 - *"Too many FP&A offers, I want more supply chain"*
-- *"I speak Spanish / I don't speak Dutch"*
+- *"Offers asking for fluent Dutch are not worth it"*
 - *"Add company X"*, *"Rotterdam is not interesting"*…
 
 I'll adjust the search. The more feedback you give, the better the offers get.
