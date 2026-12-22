@@ -1,0 +1,295 @@
+{
+  "_doc": [
+    "Target companies. Add / remove lines freely.",
+    "priorite 1: checked at every full run. priorite 2: checked every third full run (rotation).",
+    "api: automatic collection, without Claude, at every run (see the original bot for the formats).",
+    "  workday: {type, host, tenant, site} · smartrecruiters: {type, id} · rss: {type, url} ({q} = keyword, absent = full feed).",
+    "Without api: Claude explores the careers page (and searches the company on the web) at every check.",
+    "The bilans (state/bilans/) give, per company, the job platform spotted by Claude: it can then be connected as an api."
+  ],
+  "recherches_api": [
+    "graduate",
+    "trainee",
+    "supply chain",
+    "demand planner",
+    "supply planner",
+    "planner",
+    "procurement",
+    "purchasing",
+    "buyer",
+    "logistics",
+    "strategy",
+    "FP&A",
+    "financial analyst",
+    "business controller",
+    "junior",
+    "analyst"
+  ],
+  "entreprises": [
+    {
+      "nom": "Heineken",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://careers.theheinekencompany.com/"
+    },
+    {
+      "nom": "Unilever",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://careers.unilever.com/"
+    },
+    {
+      "nom": "Coca-Cola Europacific Partners",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.cocacolaep.com/careers/"
+    },
+    {
+      "nom": "Procter & Gamble",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.pgcareers.com/"
+    },
+    {
+      "nom": "PepsiCo",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.pepsicojobs.com/"
+    },
+    {
+      "nom": "Nike (EMEA HQ Hilversum)",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://careers.nike.com/"
+    },
+    {
+      "nom": "Amazon (operations & supply chain, Spain / Netherlands)",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.amazon.jobs/"
+    },
+    {
+      "nom": "Philips",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.careers.philips.com/"
+    },
+    {
+      "nom": "Ahold Delhaize / Albert Heijn",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.aholddelhaize.com/careers/"
+    },
+    {
+      "nom": "L'Oréal",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://careers.loreal.com/"
+    },
+    {
+      "nom": "Repsol",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.repsol.com/en/careers/"
+    },
+    {
+      "nom": "Mahou San Miguel",
+      "priorite": 1,
+      "api": null,
+      "carrieres": "https://www.mahou-sanmiguel.com/en-gb/trabaja-con-nosotros"
+    },
+    {
+      "nom": "ASML",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.asml.com/en/careers"
+    },
+    {
+      "nom": "FrieslandCampina",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.frieslandcampina.com/careers/"
+    },
+    {
+      "nom": "JDE Peet's",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.jdepeets.com/careers/"
+    },
+    {
+      "nom": "Danone",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.danone.com/"
+    },
+    {
+      "nom": "Nestlé",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.nestle.com/jobs"
+    },
+    {
+      "nom": "Mars",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.mars.com/"
+    },
+    {
+      "nom": "Signify",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.signify.com/global/careers"
+    },
+    {
+      "nom": "dsm-firmenich",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.dsm-firmenich.com/corporate/careers.html"
+    },
+    {
+      "nom": "Shell",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.shell.com/careers.html"
+    },
+    {
+      "nom": "Booking.com",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://jobs.booking.com/"
+    },
+    {
+      "nom": "Adyen",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.adyen.com/"
+    },
+    {
+      "nom": "Picnic",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://picnic.app/careers/"
+    },
+    {
+      "nom": "Coolblue",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.careersatcoolblue.com/"
+    },
+    {
+      "nom": "bol",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.bol.com/"
+    },
+    {
+      "nom": "Port of Rotterdam",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.portofrotterdam.com/en/about-port-authority/careers"
+    },
+    {
+      "nom": "Maersk",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.maersk.com/careers"
+    },
+    {
+      "nom": "Kuehne+Nagel",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://jobs.kuehne-nagel.com/"
+    },
+    {
+      "nom": "DHL Supply Chain",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.dhl.com/"
+    },
+    {
+      "nom": "Inditex",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.inditexcareers.com/"
+    },
+    {
+      "nom": "Mercadona",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://info.mercadona.es/en/work-with-us"
+    },
+    {
+      "nom": "Telefónica",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.telefonica.com/en/careers/"
+    },
+    {
+      "nom": "Iberdrola",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.iberdrola.com/careers"
+    },
+    {
+      "nom": "Ferrovial",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.ferrovial.com/en/careers/"
+    },
+    {
+      "nom": "Airbus (Getafe / Madrid)",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.airbus.com/en/careers"
+    },
+    {
+      "nom": "El Corte Inglés",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.elcorteingles.es/trabaja-con-nosotros/"
+    },
+    {
+      "nom": "Decathlon Spain",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://joinus.decathlon.es/"
+    },
+    {
+      "nom": "Siemens (Spain / Netherlands)",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://jobs.siemens.com/"
+    },
+    {
+      "nom": "Santander (strategy / FP&A)",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.santander.com/en/careers"
+    },
+    {
+      "nom": "BBVA (strategy / FP&A)",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://careers.bbva.com/"
+    },
+    {
+      "nom": "ING (strategy / FP&A)",
+      "priorite": 2,
+      "api": null,
+      "carrieres": "https://www.ing.jobs/"
+    }
+  ],
+  "job_boards": [
+    "linkedin.com/jobs (read only)",
+    "indeed (es.indeed.com, nl.indeed.com — read only)",
+    "infojobs.net",
+    "iamexpat.nl/career (English-speaking jobs in the Netherlands)",
+    "undutchables.nl (English-speaking jobs in the Netherlands)",
+    "traineeships.nl",
+    "intermediair.nl",
+    "nationalevacaturebank.nl",
+    "graduateland.com",
+    "welcometothejungle.com/es",
+    "glassdoor"
+  ]
+}

@@ -1,0 +1,53 @@
+name: 🔎 Chercheur
+
+on:
+  schedule:
+    # Complet (API + recherche web par Claude) : 6 h 17 et 15 h 17 UTC (7 h 17 et 16 h 17 à Madrid et
+    # Amsterdam en hiver). GitHub retarde souvent les crons de quelques dizaines de minutes.
+    - cron: "17 6,15 * * *"
+    # Rapide (API seules, Claude seulement s'il y a du nouveau) : à activer quand des entreprises
+    # auront une API dans entreprises.json, par exemple :
+    # - cron: "45 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "complet = API + web (long) ; rapide = API seules"
+        type: choice
+        options: [complet, rapide]
+        default: complet
+
+permissions:
+  contents: write   # enregistrer l'état (offres vues) dans state/
+  issues: write     # une issue par offre retenue (suivi pour toi, Anna reçoit tout sur Telegram)
+
+concurrency:
+  group: chercheur
+  cancel-in-progress: false
+
+jobs:
+  chercheur:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300   # passage complet : plusieurs appels Claude à la suite
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Installer Claude Code
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          pip install --quiet -r requirements.txt
+      - name: Chercher et noter les offres
+        working-directory: agent
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          GITHUB_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          MODE_RECHERCHE: ${{ inputs.mode || (github.event.schedule == '45 * * * *' && 'rapide') || 'complet' }}
+        run: python chercheur.py

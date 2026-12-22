@@ -1,0 +1,80 @@
+{
+  "owner": "menckley",
+  "repo": "bot-offers-anna",
+  "model": "sonnet",
+  "claude_timeout_minutes": 50,
+  "score_min": 55,
+  "max_offres_par_source": 60,
+  "notation_par_lot": 40,
+  "notation_max_turns": 40,
+  "cibles_par_lot": 7,
+  "cibles_max_turns": 60,
+  "web_libre_max_turns": 80,
+  "passages_rotation": 3,
+  "workday_liste_complete_max": 200,
+  "mots_graduate": [
+    "graduate", "grad programme", "grad program", "rotational", "early career", "early careers",
+    "early talent", "young professional", "young professionals", "trainee", "traineeship",
+    "talent programme", "talent program", "management trainee", "leadership programme",
+    "leadership program", "future leaders", "analyst programme", "analyst program",
+    "associate programme", "associate program", "recien graduado", "recien graduados",
+    "recien titulado", "jovenes talentos", "talento joven", "programa de talento"
+  ],
+  "exclure_graduate": [
+    "engineer", "engineering", "ingenieria", "civil", "mechanical", "electrical", "chemical",
+    "software", "digital", "technology", "tech", "it", "ict", "hr", "legal", "tax", "accounting",
+    "audit", "marketing", "sales", "r&d", "research", "hse", "safety", "medical", "pharmacist"
+  ],
+  "mots_stage": [
+    "intern", "internship", "stage", "stagiair", "stagiaire", "afstudeer", "afstudeerstage",
+    "werkstudent", "working student", "becario", "becaria", "beca", "practicas", "practica",
+    "placement", "summer analyst", "student"
+  ],
+  "exclure_titre": [
+    "senior", "sr", "lead", "head", "manager", "director", "directeur", "directora",
+    "principal", "vp", "vice president", "chief", "expert", "staff", "experienced", "gerente",
+    "jefe", "jefa", "responsable", "hoofd", "teamleider", "teamlead", "supervisor",
+    "accountant", "accounting", "contable", "contabilidad", "boekhouder", "audit", "auditor",
+    "tax", "fiscal", "legal", "lawyer", "abogado", "jurist", "hr", "recruiter", "talent acquisition",
+    "developer", "engineer", "ingeniero", "ingenieur", "technician", "tecnico", "monteur",
+    "operator", "operario", "operative", "picker", "driver", "chauffeur", "conductor",
+    "mechanic", "magazijnmedewerker", "mozo", "nurse", "marketing", "scientist", "architect",
+    "cashier", "cajero", "it", "software", "security", "medical"
+  ],
+  "metier_titre": [
+    "supply chain", "cadena de suministro", "demand planner", "demand planning", "supply planner",
+    "supply planning", "s&op", "s op", "planner", "planificador", "planificadora", "planificacion",
+    "logistic", "logistica", "logistiek", "inventory", "inventario", "procurement", "purchasing",
+    "buyer", "comprador", "compras", "aprovisionamiento", "sourcing", "inkoop", "inkoper",
+    "ketenregie", "operations analyst", "strateg", "estrateg", "corporate development",
+    "transformation", "fp&a", "fp a", "financial planning", "planificacion financiera",
+    "financial analyst", "finance analyst", "analista financiero", "analista financiera",
+    "business controller", "commercial controller", "business control", "budget", "forecast"
+  ],
+  "role_titre": [
+    "analyst", "analista", "associate", "specialist", "especialista", "coordinator", "coordinador",
+    "coordinadora", "consultant", "consultor", "consultora", "officer", "advisor", "adviseur",
+    "medewerker", "junior", "jr", "entry level", "starter"
+  ],
+  "domaine_titre": [
+    "operations", "operaciones", "finance", "financial", "financiero", "financiera", "financieel",
+    "planning", "business", "commercial", "performance", "pricing", "portfolio", "category",
+    "categoria", "control", "controlling"
+  ],
+  "mots_cles_metier": [
+    "supply chain", "logistic", "procurement", "purchasing", "sourcing", "planning", "operations",
+    "s&op", "inventory", "finance", "fp&a", "controlling", "strategy", "strategic", "consulting",
+    "cadena de suministro", "logistica", "compras", "estrategia", "finanzas", "inkoop", "financien"
+  ],
+  "lieux_cibles": [
+    "spain", "espana", "espagne", "es", "esp", "madrid", "alcobendas", "las rozas", "pozuelo",
+    "getafe", "tres cantos", "san sebastian de los reyes", "barcelona", "valencia", "bilbao",
+    "sevilla", "malaga", "zaragoza",
+    "netherlands", "the netherlands", "nederland", "holland", "pays bas", "nl", "nld",
+    "amsterdam", "rotterdam", "schiphol", "hoofddorp", "amstelveen", "diemen", "zaandam",
+    "utrecht", "den haag", "the hague", "s gravenhage", "delft", "leiden", "haarlem", "dordrecht",
+    "barendrecht", "eindhoven", "veldhoven", "tilburg", "breda", "venlo", "den bosch",
+    "s hertogenbosch", "nijmegen", "arnhem", "amersfoort", "hilversum", "almere", "zwolle",
+    "groningen", "maastricht"
+  ]
+}
