@@ -1,0 +1,37 @@
+name: 📣 Annonce Telegram
+
+# Envoie dans le groupe Telegram chaque fichier ajouté dans annonces/ (voir agent/annonce.py).
+on:
+  push:
+    branches: [main]
+    paths: ["annonces/*.md"]
+
+permissions:
+  contents: read
+
+jobs:
+  annonce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Envoyer les nouvelles annonces
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ] \
+             || ! git cat-file -e "$BEFORE" 2>/dev/null; then
+            files=$(git ls-files 'annonces/*.md')
+          else
+            files=$(git diff --diff-filter=A --name-only "$BEFORE" "$GITHUB_SHA" -- 'annonces/*.md')
+          fi
+          [ -z "$files" ] && { echo "Aucune nouvelle annonce."; exit 0; }
+          echo "$files"
+          cd agent && python annonce.py $(echo "$files" | sed 's|^|../|')

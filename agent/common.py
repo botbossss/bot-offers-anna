@@ -218,23 +218,25 @@ def read_json_output(path: Path, default):
 TELEGRAM_PAUSE = 1.5  # secondes entre deux messages (Telegram limite le débit par conversation)
 
 
-def telegram(text: str) -> bool:
-    """Envoie un message HTML. Renvoie True si Telegram l'a accepté. Ne lève jamais d'exception :
-    une notification ratée ne doit pas bloquer l'agent."""
+def telegram(text: str, reply_to: int | None = None) -> int | None:
+    """Envoie un message HTML (en réponse à `reply_to` si donné). Renvoie l'identifiant du message
+    envoyé, ou None en cas d'échec. Ne lève jamais d'exception : une notification ratée ne doit pas
+    bloquer l'agent."""
     token, chat = os.environ.get("TELEGRAM_BOT_TOKEN"), os.environ.get("TELEGRAM_CHAT_ID")
     if not token or not chat:
         print("(Telegram non configuré)")
-        return False
+        return None
     if DRY_RUN:
         print(f"[dry-run] Telegram :\n{text}\n")
-        return True
+        return 1
+    data = {"chat_id": chat, "text": text[:4000], "parse_mode": "HTML", "disable_web_page_preview": True}
+    if reply_to:
+        data["reply_parameters"] = {"message_id": reply_to, "allow_sending_without_reply": True}
     for attempt in range(3):
         try:
-            http_json(f"https://api.telegram.org/bot{token}/sendMessage",
-                      data={"chat_id": chat, "text": text[:4000], "parse_mode": "HTML",
-                            "disable_web_page_preview": True})
+            resp = http_json(f"https://api.telegram.org/bot{token}/sendMessage", data=data)
             time.sleep(TELEGRAM_PAUSE)
-            return True
+            return int(((resp or {}).get("result") or {}).get("message_id") or 0) or None
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", errors="replace")[:300]
             if exc.code == 429 and attempt < 2:  # trop de messages : Telegram dit combien attendre
@@ -245,11 +247,11 @@ def telegram(text: str) -> bool:
                 time.sleep(min(wait, 120) + 1)
                 continue
             print(f"⚠️  Telegram : {exc.code} {scrub(detail)}")
-            return False
+            return None
         except Exception as exc:
             print(f"⚠️  Telegram : {scrub(str(exc))}")
-            return False
-    return False
+            return None
+    return None
 
 
 def html_escape(text: str) -> str:

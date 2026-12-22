@@ -68,12 +68,9 @@ Twice a day, if new matching offers were found, a short message announcing how m
 
 No message = no new matching offer since the last search. An offer is only sent once.
 
-## Help me improve it 🙏
+## Teach the bot what you want 🙏
 
-Just write in the group (or to me), for example:
+- **Write a message in the group**, in plain words: *"Less FP&A, more supply chain"*, *"Skip offers that require fluent Dutch"*, *"Add company X"*… The bot answers "✅ Noted!" and adapts its scoring and its searches from the next search on.
+- **React to an offer**: 👍 (or ❤️ / 🔥) = more like this, 👎 = not for me.
 
-- *"Too many FP&A offers, I want more supply chain"*
-- *"Offers asking for fluent Dutch are not worth it"*
-- *"Add company X"*, *"Rotterdam is not interesting"*…
-
-I'll adjust the search. The more feedback you give, the better the offers get.
+A pinned message in the group explains it all with examples.

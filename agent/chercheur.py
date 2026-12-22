@@ -15,6 +15,7 @@ import os
 import sys
 from pathlib import Path
 
+import retours
 from common import (
     CONFIG,
     ROOT,
@@ -189,7 +190,8 @@ def run_phase(nom: str, template: str, values: dict[str, str], tools: list[str],
     return {}
 
 
-def write_bilan(examinees: list[dict], couverture: list[dict], today: str, mode: str) -> Path:
+def write_bilan(examinees: list[dict], couverture: list[dict], today: str, mode: str,
+                nouveaux_retours: dict | None = None, state: dict | None = None) -> Path:
     """Tableau lisible sur GitHub : couverture des entreprises suivies + toutes les offres examinées."""
     cell = lambda s: str(s if s is not None else "").replace("|", "/").replace("\n", " ")  # noqa: E731
     rows = []
@@ -207,6 +209,7 @@ def write_bilan(examinees: list[dict], couverture: list[dict], today: str, mode:
          f"retenue(s) (score ≥ {CONFIG['score_min']} et éligible)."), "",
         "| Score | Décision | Contrat | Offre | Entreprise | Lieu | Niveau | Raison |",
         "|---:|:---:|:---:|---|---|---|:---:|---|", *rows, "",
+        *_bloc_retours(nouveaux_retours, state),
         "<details><summary>Phases Claude de ce passage</summary>", "",
         "| Phase | Statut | Offres rendues |", "|---|---|---:|",
         *[f"| {p['phase']} | {cell(p['statut'])} | {p['offres']} |" for p in PHASES], "",
@@ -221,6 +224,22 @@ def write_bilan(examinees: list[dict], couverture: list[dict], today: str, mode:
         text = text + "\n---\n\n" + path.read_text(encoding="utf-8")
     path.write_text(text, encoding="utf-8")
     return path
+
+
+def _bloc_retours(nouveaux: dict | None, state: dict | None) -> list[str]:
+    """Section du bilan : retours Telegram reçus et consignes en vigueur."""
+    state = state or {}
+    consignes = state.get("consignes", [])
+    reactions = list(state.get("reactions", {}).values())
+    if not consignes and not reactions:
+        return []
+    nouveaux = nouveaux or {}
+    return [
+        "<details><summary>Retours d'Anna (Telegram)</summary>", "",
+        (f"Nouveaux ce passage : {nouveaux.get('consignes', 0)} message(s), {nouveaux.get('reactions', 0)} "
+         f"réaction(s). En mémoire : {reactions.count('like')} 👍, {reactions.count('dislike')} 👎."), "",
+        *[f"- {c['date']} — {c['de']} : « {c['texte']} »" for c in consignes], "",
+        "</details>", ""]
 
 
 def main() -> int:
@@ -239,11 +258,16 @@ def main() -> int:
         print("✅ Mode rapide : aucune nouvelle offre, Claude n'est pas appelé.")
         return 0
 
+    # Retours d'Anna (messages et réactions dans le groupe) : lus avant la notation pour s'appliquer
+    # dès ce passage. Pas en mode rapide sans nouveauté : l'état n'y serait pas enregistré.
+    nouveaux_retours = retours.collecter(state)
+
     (WORK / "candidats.json").write_text(json.dumps(candidats, ensure_ascii=False, indent=1))
     (WORK / "vues.json").write_text(json.dumps(sorted(
         {v.get("url", "") for v in state["vues"].values()} |
         {v.get("cle", "") for v in state["vues"].values()}), ensure_ascii=False, indent=0))
-    regles = render("regles.md", {"VUES": ".work/vues.json", "DATE": today})
+    regles = render("regles.md", {"VUES": ".work/vues.json", "DATE": today,
+                                  "RETOURS": retours.bloc_prompt(state)})
     # « Write(.work/**) » n'est pas reconnu par Claude Code en CI : on autorise l'écriture simple.
     # Sans risque : le bot ne commite que les fichiers d'état et de bilan qu'il génère lui-même.
     write_tools = ["Read", "Write", "Edit"]
@@ -297,7 +321,9 @@ def main() -> int:
                  f"(out of {len(examinees)} reviewed). Details below 👇")
     for o in retenues:
         # Telegram d'abord : on note dans l'issue si le message est bien parti.
-        o["telegram"] = "✅ envoyé" if telegram(telegram_message(o)) else "❌ échec"
+        message_id = telegram(telegram_message(o))
+        o["telegram"] = "✅ envoyé" if message_id else "❌ échec"
+        retours.memoriser_envoi(state, message_id, o)
         kind = contrat(o)
         title = (f"🎯 [{o['score']}] [{CONTRATS.get(kind, '?')}] {o['titre']} · {o['entreprise']} · "
                  f"{flag(o)} {o.get('lieu', '')}")
@@ -314,7 +340,8 @@ def main() -> int:
         state["suggestions_entreprises"] += [n for n in nouvelles if norm(n.get("nom", "")) not in connues]
 
     save_state(state)
-    changed.append(write_bilan(examinees, couverture, today, "complet" if complet else "rapide"))
+    changed.append(write_bilan(examinees, couverture, today, "complet" if complet else "rapide",
+                               nouveaux_retours, state))
     commit(changed, f"Chercheur ({'complet' if complet else 'rapide'}) : {len(retenues)} offre(s) retenue(s) "
                     f"sur {len(examinees)} ({today})")
 

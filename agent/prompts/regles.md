@@ -23,6 +23,8 @@
 - The contract type does not change the score: a junior permanent position is worth as much as a graduate programme.
 - Be demanding and honest: an 80+ must really fit.
 
+{{RETOURS}}
+
 ## Offer format
 
 ```json

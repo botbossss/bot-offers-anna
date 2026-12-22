@@ -39,6 +39,18 @@ Le plus simple : un groupe où le bot publie. Tu vois exactement ce qu'Anna reç
 
 Si Telegram transforme un jour le groupe en « supergroupe », son id change (il commence par `-100…`) : refais l'étape 3 et mets à jour le secret. Le statut de chaque envoi est noté en bas de l'issue de l'offre.
 
+## Retours d'Anna dans le groupe (messages et 👍 / 👎)
+
+- **Message texte** dans le groupe (« less FP&A, more supply chain ») : lu au début du passage suivant, confirmé par « ✅ Noted! » en réponse, puis transmis à Claude à chaque passage, pour la notation et pour la recherche. Le plus récent l'emporte en cas de contradiction. Les messages commençant par `/` sont ignorés.
+- **Réaction** sur une offre : 👍 ❤️ 🔥 = aimée, 👎 = pas pour elle. Claude s'en sert comme exemples.
+- Tout est enregistré dans `state/vues.json` (`consignes`, `reactions`) : tu peux relire ou supprimer une consigne en éditant ce fichier. Le bilan de chaque passage les récapitule.
+- **Prérequis : le bot doit être administrateur du groupe** (Infos du groupe → Modifier → Administrateurs → Ajouter le bot). Sinon Telegram ne lui transmet ni les messages ni les réactions.
+- Telegram ne garde ces retours que 24 h : avec 2 passages par jour, rien ne se perd. Si le bot ne tourne pas pendant plus d'une journée, les retours de cette période sont perdus.
+
+## Annonces dans le groupe
+
+Ajouter un fichier `annonces/<date>-<sujet>.md` (HTML Telegram, une ligne `---` = un nouveau message) et le pousser sur `main` : le workflow 📣 l'envoie dans le groupe et épingle le premier message.
+
 ## Premier lancement
 
 Actions → 🔎 Chercheur → **Run workflow** (mode `complet`). Compter 20 à 40 minutes. Vérifie ensuite le bilan dans `state/bilans/` et les messages dans le groupe.

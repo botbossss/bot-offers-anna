@@ -1,7 +1,10 @@
 import json
+import re
 
+import annonce
 import chercheur
 import common
+import retours
 import sources
 
 OFFRE = {"id": "abcdef012345", "titre": "Supply Chain Graduate Programme", "entreprise": "Heineken",
@@ -64,9 +67,9 @@ def test_telegram_dry_run(monkeypatch):
     monkeypatch.setattr(common, "DRY_RUN", True)
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
     monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
-    assert common.telegram("hello") is True
+    assert common.telegram("hello") == 1
     monkeypatch.delenv("TELEGRAM_CHAT_ID")
-    assert common.telegram("hello") is False
+    assert common.telegram("hello") is None
 
 
 def test_read_json_output_tolerates_fence(tmp_path):
@@ -132,7 +135,7 @@ def test_mode_rapide_sans_nouvelle_offre_n_appelle_pas_claude(monkeypatch, tmp_p
 
 
 def test_prompts_render():
-    regles = common.render("regles.md", {"VUES": "v", "DATE": "d"})
+    regles = common.render("regles.md", {"VUES": "v", "DATE": "d", "RETOURS": "r"})
     for name in ("notation.md", "cibles.md", "web_libre.md"):
         text = common.render(name, {"REGLES": regles, "SORTIE": "o", "CANDIDATS": "c", "ENTREPRISES": "- X"})
         assert "{{" not in text, name
@@ -192,3 +195,59 @@ def test_deja_vu():
     assert sources.deja_vu(src, "/job/Madrid/Supply-Chain-Analyst_JR1")
     assert not sources.deja_vu(src, "/job/Madrid/Demand-Planner_JR2")
     assert not sources.deja_vu({}, "/job/x")
+
+
+def _msg(uid, text, chat="-42", mid=100, bot=False):
+    return {"update_id": uid, "message": {"message_id": mid, "date": 1766400000, "text": text,
+                                          "chat": {"id": int(chat)}, "from": {"first_name": "Anna", "is_bot": bot}}}
+
+
+def _reac(uid, mid, emojis, chat="-42"):
+    return {"update_id": uid, "message_reaction": {"chat": {"id": int(chat)}, "message_id": mid,
+                                                   "new_reaction": [{"type": "emoji", "emoji": e} for e in emojis]}}
+
+
+def test_retours_consignes_et_reactions(monkeypatch):
+    envoyes = []
+    monkeypatch.setattr(retours, "telegram", lambda text, reply_to=None: envoyes.append((text, reply_to)) or 1)
+    state = {"vues": {}}
+    retours.memoriser_envoi(state, 7, dict(OFFRE, titre="Demand Planner"))
+    retours.memoriser_envoi(state, 8, dict(OFFRE, titre="Business Controller", niveau=3))
+    res = retours.traiter(state, [
+        _msg(10, "Less FP&A, more supply chain", mid=50),
+        _msg(11, "/start@bot"),                       # commande : ignorée
+        _msg(12, "from another chat", chat="-99"),    # autre conversation : ignorée
+        _msg(13, "bot talk", bot=True),               # message d'un bot : ignoré
+        _reac(14, 7, ["👍"]), _reac(15, 8, ["❤"]), _reac(16, 8, ["👎"]),
+        _reac(17, 999, ["👍"]),                       # message inconnu : ignoré
+    ], "-42")
+    assert res == {"consignes": 1, "reactions": 3}
+    assert state["telegram_offset"] == 18
+    assert [c["texte"] for c in state["consignes"]] == ["Less FP&A, more supply chain"]
+    assert state["reactions"] == {"7": "like", "8": "dislike"}
+    assert len(envoyes) == 1 and envoyes[0][1] == 50 and "Less FP&amp;A" in envoyes[0][0]
+    retours.traiter(state, [_reac(18, 7, [])], "-42")  # réaction retirée
+    assert state["reactions"] == {"8": "dislike"}
+    bloc = retours.bloc_prompt(state)
+    assert "Less FP&A, more supply chain" in bloc and "Business Controller" in bloc and "most recent" in bloc
+    assert "Demand Planner" not in bloc
+
+
+def test_bloc_prompt_vide_et_rendu():
+    assert retours.bloc_prompt({}) == ""
+    regles = common.render("regles.md", {"VUES": "v", "DATE": "d", "RETOURS": ""})
+    assert "{{" not in regles
+
+
+def test_annonces_valides():
+    autorises = {"b", "i", "u", "s", "a", "code", "pre", "blockquote"}
+    fichiers = sorted((common.ROOT / "annonces").glob("*.md"))
+    assert fichiers
+    for f in fichiers:
+        morceaux = annonce.parties(f.read_text(encoding="utf-8"))
+        assert len(morceaux) >= 1
+        for m in morceaux:
+            assert len(m) < 4000, f.name
+            assert set(re.findall(r"</?([a-z]+)", m)) <= autorises, f.name
+            assert not re.search(r"&(?!amp;|lt;|gt;|quot;)", m), f"& non échappé dans {f.name}"
+    assert annonce.parties("a\n---\nb\n---\n") == ["a", "b"]
