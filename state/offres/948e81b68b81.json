@@ -1,0 +1,32 @@
+{
+ "titre": "Material Planner",
+ "entreprise": "Alstom",
+ "lieu": "Madrid",
+ "pays": "Spain",
+ "url": "https://freehire.me/jobs/material-planner-alstom-itz2pdib",
+ "source": "web:freehire",
+ "contrat": "cdi",
+ "score": 65,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Material planner at Alstom in Madrid. You plan materials from bills of materials, follow inventory and demand, and coordinate with purchasing, production and logistics.",
+ "raisons": [
+  "Planning role in Madrid",
+  "Inventory and demand analysis"
+ ],
+ "alertes": [
+  "Experience level not stated",
+  "SAP, ERP/MRP and Lean expected",
+  "Contract type not stated; seen on an aggregator only"
+ ],
+ "verdict": "Relevant planning role, but the expected seniority is unknown.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": null
+ },
+ "id": "948e81b68b81",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 40
+}

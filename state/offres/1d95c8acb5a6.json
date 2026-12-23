@@ -1,0 +1,32 @@
+{
+ "titre": "Gestor/a de Planificación y Programación de Ventas",
+ "entreprise": "Repsol",
+ "lieu": "Madrid",
+ "pays": "Spain",
+ "url": "https://repsol.wd3.myworkdayjobs.com/Ref_Ext/job/Campus-Repsol-Madrid/Tcnico-a-de-Planificacin-y-Programacin-de-Ventas_83773",
+ "source": "cible:Repsol",
+ "contrat": "cdi",
+ "score": 67,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Sales planning and scheduling role at Campus Repsol. The listed skills are analytical work, continuous improvement, data-driven decision making and supply chain. The posting gives no detailed task list.",
+ "raisons": [
+  "Planning role with supply chain listed as a required skill",
+  "Madrid"
+ ],
+ "alertes": [
+  "No experience level or tasks published",
+  "Could lean towards commercial planning rather than supply planning",
+  "Contract type not stated"
+ ],
+ "verdict": "Likely a planning role close to supply chain, but too little detail to score higher.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": null
+ },
+ "id": "1d95c8acb5a6",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 37
+}
