@@ -1,0 +1,33 @@
+{
+ "titre": "Analytics - Future Leaders Graduate Program",
+ "entreprise": "Picnic",
+ "lieu": "Amsterdam",
+ "pays": "Netherlands",
+ "url": "https://jobs.picnic.app/en/vacancies/J96UDJ5O/graduate-programs/analytics-future-leaders-graduate-program/amsterdam/north-holland/netherlands",
+ "source": "cible:Picnic",
+ "contrat": "graduate",
+ "score": 56,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Graduate programme where you own a domain inside a business team from day one. Domains include logistics (fulfilment, demand forecasting, route optimisation) and consumer (pricing, supplier analysis, commercial strategy). You build analytical solutions yourself.",
+ "raisons": [
+  "Possible domain in demand forecasting and logistics analytics",
+  "Fluent English required, Dutch only a plus",
+  "Entry level"
+ ],
+ "alertes": [
+  "Requires a Master's degree, ideally quantitative; your profile lists a Bachelor only",
+  "Python / SQL / Excel expected or to be learned quickly",
+  "The domain (logistics or other) is not guaranteed"
+ ],
+ "verdict": "Attractive if you land in logistics, but the Master's requirement weighs heavily.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "9af573979ed5",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 64
+}

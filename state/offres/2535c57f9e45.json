@@ -1,0 +1,32 @@
+{
+ "titre": "G100 Program EMEA (graduate programme, talent pool)",
+ "entreprise": "DHL Supply Chain",
+ "lieu": "Spain or Netherlands (site not specified)",
+ "pays": "Spain",
+ "url": "https://careers.dhl.com/eu/es/g100-program-2-0",
+ "source": "cible:DHL Supply Chain",
+ "contrat": "graduate",
+ "score": 66,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "DHL Supply Chain's graduate programme for graduates and young professionals across EMEA, including Spain and the Netherlands. It gives exposure to areas such as operations, KPIs, IT and engineering. Applications go through a talent pool rather than a specific vacancy.",
+ "raisons": [
+  "Supply chain graduate programme open in both of your countries",
+  "Aimed at graduates and early-career profiles"
+ ],
+ "alertes": [
+  "No specific open vacancy or closing date: you register in a talent pool",
+  "Degree and language requirements are not stated",
+  "May involve operational roles on site"
+ ],
+ "verdict": "Worth registering: a relevant supply chain programme, though no concrete position is advertised.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": "https://careers.dhl.com/eu/es/g100-program-talentpools"
+ },
+ "id": "2535c57f9e45",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 58
+}
