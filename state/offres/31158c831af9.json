@@ -1,0 +1,31 @@
+{
+ "titre": "Demand Planner",
+ "entreprise": "Adam Foods",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://freehire.me/jobs/demand-planner-adam-foods-ssxw2hdj",
+ "source": "web:freehire",
+ "contrat": "cdi",
+ "score": 58,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Demand planner role at the Spanish food group Adam Foods, hybrid in Barcelona. It covers demand forecasting in an FMCG environment.",
+ "raisons": [
+  "Demand planning in food FMCG",
+  "Spanish-speaking role"
+ ],
+ "alertes": [
+  "2-3 years of demand planning, forecasting or supply chain experience asked",
+  "Contract type not stated"
+ ],
+ "verdict": "Right function, but it asks for more experience than you have.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": "https://freehire.me/api/v1/go/demand-planner-adam-foods-ssxw2hdj?src=web"
+ },
+ "id": "31158c831af9",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 114
+}

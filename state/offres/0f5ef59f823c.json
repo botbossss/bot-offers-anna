@@ -1,0 +1,34 @@
+{
+ "titre": "Demand Planner - Temporary",
+ "entreprise": "Grupo Planeta",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://freehire.me/jobs/demand-planner-temporal-grupo-planeta-wu3gmvvb",
+ "source": "web:freehire",
+ "contrat": "cdd",
+ "score": 72,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Temporary demand planner position at the media and publishing group Grupo Planeta, on site in Barcelona. The role covers demand planning and analysis tasks. It is pitched at about one year of analysis or planning experience.",
+ "raisons": [
+  "Core supply chain role (demand planning)",
+  "Asks for 1 year of analysis or planning experience, which matches your profile",
+  "High level of English required"
+ ],
+ "alertes": [
+  "Temporary contract, length not stated",
+  "Barcelona, not one of your priority cities",
+  "On site",
+  "Seen on an aggregator; official posting not located"
+ ],
+ "verdict": "Good junior demand planning match, held back by the temporary contract and Barcelona location.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": "https://freehire.me/api/v1/go/demand-planner-temporal-grupo-planeta-wu3gmvvb?src=web"
+ },
+ "id": "0f5ef59f823c",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 99
+}

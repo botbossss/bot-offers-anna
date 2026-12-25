@@ -1,0 +1,32 @@
+{
+ "titre": "Jr. Buyer",
+ "entreprise": "Zovea",
+ "lieu": "Amsterdam",
+ "pays": "Netherlands",
+ "url": "https://freehire.me/jobs/jr-buyer-zovea-ollwhu4d",
+ "source": "web:freehire",
+ "contrat": "cdi",
+ "score": 62,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Junior buyer role combining purchasing and logistics, with stock and order overviews. It supports retail accounts such as Jumbo and Plus and international plans.",
+ "raisons": [
+  "Purchasing and logistics in Amsterdam",
+  "1-2 years of experience asked"
+ ],
+ "alertes": [
+  "Dutch needed for the Jumbo and Plus accounts",
+  "Contract type not stated",
+  "Asks for your salary expectation"
+ ],
+ "verdict": "Good junior buying role, limited by the Dutch needed for retail accounts.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": "https://freehire.me/api/v1/go/jr-buyer-zovea-ollwhu4d?src=web"
+ },
+ "id": "a25398f44b9e",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 110
+}
