@@ -1,0 +1,33 @@
+{
+ "titre": "Demand Planner & Supply Chain Specialist",
+ "entreprise": "Talent Match (unnamed industrial client)",
+ "lieu": "Barcelona",
+ "pays": "Spain",
+ "url": "https://freehire.me/jobs/demand-planner-supply-chain-specialist-talent-match-rui7h6v3",
+ "source": "web:freehire.me",
+ "contrat": "cdi",
+ "score": 66,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Plan production and demand in an industrial company, reporting to the Supply Chain Manager. You build MPS and MRP plans, set inventory levels in the ERP and coordinate with sales and production. You also negotiate with suppliers on cost and lead times.",
+ "raisons": [
+  "Demand planning and inventory work, your top priority",
+  "English B2 is enough and no minimum years are stated"
+ ],
+ "alertes": [
+  "Barcelona, not one of your priority cities",
+  "Asks for industrial planning experience and a degree in Engineering, Business or Economics",
+  "Found on an aggregator that showed it as open; no employer page found",
+  "Contract type not confirmed"
+ ],
+ "verdict": "Good supply chain match, but in Barcelona and with few details on the employer.",
+ "duree": "not specified",
+ "langue": "es",
+ "candidature": {
+  "url": "https://freehire.me/api/v1/go/demand-planner-supply-chain-specialist-talent-match-rui7h6v3?src=web"
+ },
+ "id": "d8ca67decece",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 163
+}

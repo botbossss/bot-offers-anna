@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 1,
+ "rotation": 2,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -315,6 +315,11 @@
    "carrieres": "https://careers.nutreco.com/",
    "nom": "Nutreco",
    "pourquoi": "Several supply planning and S&OP roles in the Netherlands and Spain."
+  },
+  {
+   "carrieres": "https://insudpharma.jobs.hr.cloud.sap/",
+   "nom": "Exeltis / Insud Pharma",
+   "pourquoi": "Madrid pharma group reported to hire junior demand planners."
   }
  ],
  "telegram_messages": {
@@ -878,6 +883,56 @@
    "score": 55,
    "titre": "HeadQuarters Graduate Program"
   },
+  "155": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed company, Amsterdam)",
+   "id": "53e4aebe87ce",
+   "lieu": "Amsterdam",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 70,
+   "titre": "Supply Chain Planner (1-3 years)"
+  },
+  "156": {
+   "contrat": "cdi",
+   "entreprise": "Talent Match (unnamed industrial client)",
+   "id": "d8ca67decece",
+   "lieu": "Barcelona",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 66,
+   "titre": "Demand Planner & Supply Chain Specialist"
+  },
+  "157": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed energy company, Rotterdam)",
+   "id": "797bdd240e64",
+   "lieu": "Rotterdam",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 60,
+   "titre": "Supply Chain Planner (energy sector)"
+  },
+  "158": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed company, Maassluis)",
+   "id": "4437c731e9c4",
+   "lieu": "Maassluis (Rotterdam area)",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 58,
+   "titre": "Supply Planner"
+  },
+  "159": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed company, Aalsmeer)",
+   "id": "325a642e429b",
+   "lieu": "Aalsmeer (Amsterdam area)",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 58,
+   "titre": "Supply Chain Coordinator (Aalsmeer)"
+  },
   "16": {
    "contrat": "cdi",
    "entreprise": "Nestlé",
@@ -887,6 +942,16 @@
    "pays": "Spain",
    "score": 70,
    "titre": "Supply Chain Analytics Specialist, Purina EUR"
+  },
+  "160": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed company, Utrecht)",
+   "id": "d1343ea3e67a",
+   "lieu": "Utrecht",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 56,
+   "titre": "Supply Chain Planner (Utrecht)"
   },
   "17": {
    "contrat": "cdi",
@@ -2443,6 +2508,14 @@
    "score": 64,
    "url": "amazon.jobs/en/jobs/10610121/supply-chain-manager-rocaas-intermodal-strategy"
   },
+  "32348812a575": {
+   "cle": "Repsol | Analista de Riesgo Crediticio y Gestión de Deuda",
+   "date": "2026-12-27",
+   "raison": "Low score: it is a finance role outside your three families, and the posting is too thin to judge the level.",
+   "retenue": false,
+   "score": 32,
+   "url": "freehire.me/jobs/analista-de-riesgo-crediticio-y-gestion-de-deuda-repsol-ngas4rmq"
+  },
   "3250e0c9cc2a": {
    "cle": "El Corte Inglés | Process Owner TMS",
    "date": "2026-12-24",
@@ -2450,6 +2523,14 @@
    "retenue": false,
    "score": 48,
    "url": "freehire.me/jobs/process-owner-tms-elcorteingles-knm2am2b"
+  },
+  "325a642e429b": {
+   "cle": "Michael Page (unnamed company, Aalsmeer) | Supply Chain Coordinator (Aalsmeer)",
+   "date": "2026-12-27",
+   "raison": "Accessible supply chain role near Amsterdam, held back by Dutch and its operational side.",
+   "retenue": true,
+   "score": 58,
+   "url": "michaelpage.nl/job-detail/supply-chain-coordinator/ref/jn-102026-7128238"
   },
   "358189616b4b": {
    "cle": "Repsol | Analista de Estrategia Corporativa y Optimización",
@@ -2651,6 +2732,14 @@
    "score": 44,
    "url": "freehire.me/jobs/demand-planner-eqom-kglrmx7p"
   },
+  "4437c731e9c4": {
+   "cle": "Michael Page (unnamed company, Maassluis) | Supply Planner",
+   "date": "2026-12-27",
+   "raison": "Very accessible on experience, but fluent Dutch is required.",
+   "retenue": true,
+   "score": 58,
+   "url": "michaelpage.nl/job-detail/supply-planner/ref/jn-102026-7125563"
+  },
   "445c4470d8ac": {
    "cle": "Decathlon | Responsable de Sección Logística (Warehouse Department Manager) - DC Madrid",
    "date": "2026-12-23",
@@ -2722,6 +2811,14 @@
    "retenue": true,
    "score": 66,
    "url": "iamexpat.nl/career/jobs-netherlands/supply-chain-logistics-positions/supply-chain-planner-temporary/nZnW28kPA4x85zaFbqsWLS"
+  },
+  "4b4600141986": {
+   "cle": "FrieslandCampina | Global Traineeship (Global Functions: Supply Chain / Finance), March 2027 cohort",
+   "date": "2026-12-27",
+   "raison": "Rejected: the official page says applications ran from 1 September to 4 October 2026.",
+   "retenue": false,
+   "score": 70,
+   "url": "careers.frieslandcampina.com/global/en/page/global-traineeship-frieslandcampina"
   },
   "4b76e66b4957": {
    "cle": "Wow Concept | FP&A Analyst",
@@ -2802,6 +2899,14 @@
    "retenue": true,
    "score": 74,
    "url": "jobs.siemens.com/en_US/externaljobs/JobDetail/528590"
+  },
+  "53e4aebe87ce": {
+   "cle": "Michael Page (unnamed company, Amsterdam) | Supply Chain Planner (1-3 years)",
+   "date": "2026-12-27",
+   "raison": "Strong fit on role, city and seniority, marked down for the Dutch requirement.",
+   "retenue": true,
+   "score": 70,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-112026-7140661"
   },
   "54aa5506bb18": {
    "cle": "Shell | Shell Graduate Programme 2027 - Netherlands",
@@ -3034,6 +3139,14 @@
    "retenue": true,
    "score": 84,
    "url": "sandoz.wd103.myworkdayjobs.com/Sandoz_Careers/job/Almere-Sandoz/Supply-Planner--Netherlands_REQ-10033098"
+  },
+  "652e30561925": {
+   "cle": "Amazon | Hub Delivery Account Manager",
+   "date": "2026-12-27",
+   "raison": "Scored 40 because it is mostly partner management in last-mile operations, outside your three target role families.",
+   "retenue": false,
+   "score": 40,
+   "url": "amazon.jobs/en/jobs/10605670/hub-delivery-account-manager"
   },
   "658176db8bad": {
    "cle": "Van Oord | Traineeship Business (Procurement & Supply Chain track)",
@@ -3323,6 +3436,14 @@
    "score": 58,
    "url": "amazon.jobs/en/jobs/10617612/transport-performance-analyst-eu-amxl-xloc"
   },
+  "797bdd240e64": {
+   "cle": "Michael Page (unnamed energy company, Rotterdam) | Supply Chain Planner (energy sector)",
+   "date": "2026-12-27",
+   "raison": "Relevant role, but the 2 years of supply chain experience and strong Dutch make it a stretch.",
+   "retenue": true,
+   "score": 60,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-112026-7147624"
+  },
   "79b4c2efd6b9": {
    "cle": "Ahold Delhaize | International Traineeship - Finance",
    "date": "2026-12-23",
@@ -3330,6 +3451,14 @@
    "retenue": false,
    "score": 68,
    "url": "careers.aholddelhaize.com/young-professionals/traineeships"
+  },
+  "7a1cadd78c42": {
+   "cle": "Michael Page (unnamed manufacturer, Madrid) | Logistics Coordinator",
+   "date": "2026-12-27",
+   "raison": "Good location, but it asks for 3-4 years of transport coordination that you do not have.",
+   "retenue": false,
+   "score": 48,
+   "url": "michaelpage.es/job-detail/logistics-coordinator/ref/jn-122026-7168747"
   },
   "7abbea4b7840": {
    "cle": "Maersk | FinOps and BPE Specialist (Air Freight)",
@@ -3811,6 +3940,14 @@
    "score": 52,
    "url": "freehire.me/jobs/demand-planner-sfera-moda-mujer-elcorteingles-473azvzz"
   },
+  "9c435d5f96a6": {
+   "cle": "Michael Page (unnamed company, Rotterdam) | Supply Chain Planner (temporary, cross-dock)",
+   "date": "2026-12-27",
+   "raison": "No Dutch barrier, but the experience asked is well above yours.",
+   "retenue": false,
+   "score": 46,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-112026-7141219"
+  },
   "9c55c779778e": {
    "cle": "Amazon | Logistics Scheduler, CO OTR",
    "date": "2026-12-22",
@@ -4018,6 +4155,14 @@
    "retenue": true,
    "score": 68,
    "url": "freehire.me/jobs/supply-chain-project-coordinator-ftc-quaker-houghton-hlinwhcw"
+  },
+  "aa69551079fc": {
+   "cle": "Michael Page (unnamed automotive organisation, Madrid) | Consultor/a Económico-Financiero/a (automotive sector)",
+   "date": "2026-12-27",
+   "raison": "Accessible and in Madrid, but outside your three role families.",
+   "retenue": false,
+   "score": 45,
+   "url": "michaelpage.es/job-detail/consultor-econ%C3%B3mico-financiero-empresa-automoci%C3%B3n-madrid/ref/jn-102026-7137917"
   },
   "aad6fed98096": {
    "cle": "The Adecco Group | Analyst - Group Insights & Strategy",
@@ -4451,6 +4596,14 @@
    "score": 25,
    "url": "freehire.me/jobs/supply-chain-planner-agf-jansen-dongen-b-v-6so75jv3"
   },
+  "d1343ea3e67a": {
+   "cle": "Michael Page (unnamed company, Utrecht) | Supply Chain Planner (Utrecht)",
+   "date": "2026-12-27",
+   "raison": "Good content, but planner experience and Dutch are both required.",
+   "retenue": true,
+   "score": 56,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-122026-7159676"
+  },
   "d19e352883e1": {
    "cle": "Miebach Consulting | Strategy Analyst (Madrid or Barcelona)",
    "date": "2026-12-22",
@@ -4514,6 +4667,14 @@
    "retenue": true,
    "score": 85,
    "url": "jobs.smartrecruiters.com/T-SystemsIberia/744000166984364"
+  },
+  "d8ca67decece": {
+   "cle": "Talent Match (unnamed industrial client) | Demand Planner & Supply Chain Specialist",
+   "date": "2026-12-27",
+   "raison": "Good supply chain match, but in Barcelona and with few details on the employer.",
+   "retenue": true,
+   "score": 66,
+   "url": "freehire.me/jobs/demand-planner-supply-chain-specialist-talent-match-rui7h6v3"
   },
   "d99d2278cd1d": {
    "cle": "Unilever | Record To Report Specialist",
