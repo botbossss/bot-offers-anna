@@ -1,0 +1,32 @@
+{
+ "titre": "Demand Planner",
+ "entreprise": "Lincks (for a fruit and vegetable company)",
+ "lieu": "Rotterdam",
+ "pays": "Netherlands",
+ "url": "https://www.lincks.nl/vacature/2991/demand-planner-5",
+ "source": "web:lincks.nl",
+ "contrat": "cdi",
+ "score": 56,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Demand planner for a fruit and vegetable company, recruited by Lincks. You translate commercial developments into demand forecasts and bring stakeholders along. SAP or ERP experience is a plus.",
+ "raisons": [
+  "Demand planning in Rotterdam",
+  "Open to an early-career profile with some supply chain experience"
+ ],
+ "alertes": [
+  "A good command of Dutch is required (you are intermediate)",
+  "Relevant supply chain experience requested",
+  "No publication date; contract type to confirm with the recruiter"
+ ],
+ "verdict": "Right role and city, penalised by the Dutch requirement.",
+ "duree": "not specified",
+ "langue": "nl",
+ "candidature": {
+  "url": null
+ },
+ "id": "b13df89d42cc",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 159
+}
