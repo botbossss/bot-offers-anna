@@ -1,0 +1,35 @@
+{
+ "titre": "Junior Procurement Officer",
+ "entreprise": "Onstream Group",
+ "lieu": "The Hague",
+ "pays": "Netherlands",
+ "url": "https://www.onstreamgroup.com/vacancy/junior-procurement-officer/",
+ "source": "web:onstreamgroup.com",
+ "contrat": "cdi",
+ "score": 63,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Junior procurement role at the head office, linking international suppliers, local entities and logistics partners. You support the full cycle from requests for quotation to purchase orders and delivery follow-up, working in Odoo. You also help set up and standardise procurement processes and support negotiations.",
+ "raisons": [
+  "Procurement is a top-priority family",
+  "1-3 years of experience requested, close to your level",
+  "Supply chain or business degree asked for",
+  "French is a plus"
+ ],
+ "alertes": [
+  "Requires fluent Dutch and English (yours is intermediate Dutch): score lowered",
+  "The Hague, not one of your priority cities",
+  "Contract type not stated (recorded as permanent by default)",
+  "Salary of 3,000-4,000 gross, period not stated (probably monthly)"
+ ],
+ "verdict": "A real junior procurement role on the company's own site, held back mainly by the fluent Dutch requirement.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "518c1adbb1c2",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 169
+}

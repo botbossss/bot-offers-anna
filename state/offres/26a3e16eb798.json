@@ -1,0 +1,33 @@
+{
+ "titre": "Comprador Internacional (International Buyer)",
+ "entreprise": "Michael Page (unnamed company, Madrid)",
+ "lieu": "Madrid",
+ "pays": "Spain",
+ "url": "https://www.michaelpage.es/job-detail/comprador-internacional/ref/jn-122026-7163671",
+ "source": "web:michaelpage.es",
+ "contrat": "cdi",
+ "score": 58,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "International buyer role in Madrid offered through Michael Page, for an unnamed company. The listing mentions sourcing and supplier management in an international environment. Salary shown is 31,500-38,500 EUR per year.",
+ "raisons": [
+  "Purchasing is a top-priority family",
+  "Madrid",
+  "International environment suits your languages"
+ ],
+ "alertes": [
+  "Only the Michael Page listing page could be read (the detail page was blocked): check the required experience and languages",
+  "It asks for sourcing and supplier management experience, so it may be mid-level",
+  "Contract type to confirm"
+ ],
+ "verdict": "Good family and city, but the required experience is unverified and may be above junior.",
+ "duree": "permanent",
+ "langue": "es",
+ "candidature": {
+  "url": null
+ },
+ "id": "26a3e16eb798",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 170
+}
