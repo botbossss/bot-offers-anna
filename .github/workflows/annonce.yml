@@ -2,6 +2,7 @@ name: 📣 Annonce Telegram
 
 # Envoie dans le groupe Telegram chaque fichier ajouté dans annonces/ (voir agent/annonce.py).
 on:
+  workflow_dispatch:
   push:
     branches: [main]
     paths: ["annonces/*.md"]
