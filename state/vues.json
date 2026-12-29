@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 3,
+ "rotation": 1,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -340,6 +340,26 @@
    "carrieres": "https://essity.wd3.myworkdayjobs.com/Go_Grad_Job_Opportunities",
    "nom": "Essity",
    "pourquoi": "Graduate programmes in Spain and the Netherlands."
+  },
+  {
+   "carrieres": "https://bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi",
+   "nom": "Bacardi",
+   "pourquoi": "European demand and supply planning Centre of Excellence in Barcelona, working in English."
+  },
+  {
+   "carrieres": "https://www.henkel.com/careers",
+   "nom": "Henkel",
+   "pourquoi": "Supply planning hub in Barcelona with regular 1-2 year network planner roles."
+  },
+  {
+   "carrieres": "https://arcteryx.com/careers",
+   "nom": "Arc'teryx",
+   "pourquoi": "Growing EMEA supply chain planning team in Amsterdam."
+  },
+  {
+   "carrieres": "https://carreras.kpmg.es/",
+   "nom": "KPMG Spain",
+   "pourquoi": "Large September graduate intake in Madrid, including strategy consulting."
   }
  ],
  "telegram_messages": {
@@ -1003,6 +1023,46 @@
    "score": 58,
    "titre": "Comprador Internacional (International Buyer)"
   },
+  "166": {
+   "contrat": "cdi",
+   "entreprise": "Bacardi",
+   "id": "8daaff39cad4",
+   "lieu": "Barcelona",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 70,
+   "titre": "Supply Planner Europe CoE"
+  },
+  "167": {
+   "contrat": "cdi",
+   "entreprise": "Henkel",
+   "id": "954f9fba60cc",
+   "lieu": "Barcelona",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 67,
+   "titre": "Network Supply Planner (Adhesive Technologies)"
+  },
+  "168": {
+   "contrat": "cdi",
+   "entreprise": "El Corte Inglés",
+   "id": "0026dbc5b874",
+   "lieu": "Madrid",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 66,
+   "titre": "Gestor/a de mercancía"
+  },
+  "169": {
+   "contrat": "cdi",
+   "entreprise": "Bacardi",
+   "id": "3635be5a54f8",
+   "lieu": "Barcelona",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 64,
+   "titre": "Demand Planner, Distributor Markets EUR CoE"
+  },
   "17": {
    "contrat": "cdi",
    "entreprise": "Royal Den Hartogh Logistics",
@@ -1012,6 +1072,36 @@
    "pays": "Spain",
    "score": 70,
    "titre": "Junior Logistics Planner"
+  },
+  "170": {
+   "contrat": "cdi",
+   "entreprise": "Avery Dennison",
+   "id": "0222504e2b9f",
+   "lieu": "Zoeterwoude",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 56,
+   "titre": "Supply Chain Planner"
+  },
+  "171": {
+   "contrat": "cdi",
+   "entreprise": "El Corte Inglés",
+   "id": "48186c1abd7b",
+   "lieu": "Madrid",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 55,
+   "titre": "Ecommerce Omnichannel Operations"
+  },
+  "172": {
+   "contrat": "cdi",
+   "entreprise": "KLM",
+   "id": "1b31731c7551",
+   "lieu": "Amstelveen",
+   "niveau": 3,
+   "pays": "Netherlands",
+   "score": 55,
+   "titre": "Finance Business Analyst Level 2"
   },
   "18": {
    "contrat": "cdi",
@@ -1846,6 +1936,14 @@
  },
  "telegram_offset": 64300468,
  "vues": {
+  "0026dbc5b874": {
+   "cle": "El Corte Inglés | Gestor/a de mercancía",
+   "date": "2026-12-29",
+   "raison": "A junior-friendly stock and purchase planning role in Madrid, held back by the retail experience requirement and no official confirmation.",
+   "retenue": true,
+   "score": 66,
+   "url": "freehire.me/jobs/gestor-a-de-mercancia-elcorteingles-jfa3hupb"
+  },
   "0069c2ab87fc": {
    "cle": "Cerealto | Demand Planner Junior",
    "date": "2026-12-22",
@@ -1869,6 +1967,14 @@
    "retenue": false,
    "score": 50,
    "url": "ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/SCQM---Supply-Chain-and-Quality-Manager----Aerostructures-Doors_JR10448805-1"
+  },
+  "0222504e2b9f": {
+   "cle": "Avery Dennison | Supply Chain Planner",
+   "date": "2026-12-29",
+   "raison": "Relevant planning job, scored down for the 3-year requirement and the local residency condition.",
+   "retenue": true,
+   "score": 56,
+   "url": "jobs.smartrecruiters.com/AveryDennison/744000169222189-supply-chain-planner"
   },
   "03e862c3b591": {
    "cle": "Nestlé | Supply Chain Analytics Specialist, Purina EUR",
@@ -1917,6 +2023,14 @@
    "retenue": false,
    "score": 25,
    "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Integral-Product-Planner--IPP-_J-00355488-1"
+  },
+  "078b2f4883b1": {
+   "cle": "El Corte Inglés | Analista Funcional Junior SAP - Control de Gestión",
+   "date": "2026-12-29",
+   "raison": "Accessible junior role, but essentially SAP support (IT), which is outside your target families.",
+   "retenue": false,
+   "score": 40,
+   "url": "freehire.me/jobs/analista-funcional-junior-sap-control-de-gestion-elcorteingles-xmymzj56"
   },
   "07b018d5c3a8": {
    "cle": "Just Good People | Demand Planner",
@@ -2238,6 +2352,14 @@
    "score": 30,
    "url": "freehire.me/jobs/ai-process-transformation-specialist-santander-6p7ab2db"
   },
+  "1b31731c7551": {
+   "cle": "KLM | Finance Business Analyst Level 2",
+   "date": "2026-12-29",
+   "raison": "Good FP&A match on experience and location, lowered for the fluent Dutch requirement.",
+   "retenue": true,
+   "score": 55,
+   "url": "vacancy.klm.com/KLM/job/Amstelveen-Finance-Business-Analyst-Level-2/1380357457"
+  },
   "1b581aba2a67": {
    "cle": "Shell | STR Operations Development Program (Commercial Operations Development Program)",
    "date": "2026-12-25",
@@ -2325,6 +2447,22 @@
    "retenue": true,
    "score": 56,
    "url": "freehire.me/jobs/demand-planner-frit-ravich-fctyxott"
+  },
+  "20e522303b6d": {
+   "cle": "Arc'teryx | DTC Merchandise Planner, Supply Chain EMEA",
+   "date": "2026-12-29",
+   "raison": "Rejected: requires 3-5+ years in merchandise or demand planning, listed as 5+.",
+   "retenue": false,
+   "score": 35,
+   "url": "freehire.me/jobs/dtc-merchandise-planner-supply-chain-emea-m-w-d-arc-teryx-equipment-u3mwwobn"
+  },
+  "215f4ea15cb4": {
+   "cle": "ASML | Data Analyst & Business Intelligence - Early Career Position",
+   "date": "2026-12-29",
+   "raison": "Rejected: applications closed on 20/12/2026, and it requires a master's degree.",
+   "retenue": false,
+   "score": 30,
+   "url": "zapply.jobs/jobs/07fa685d-4959-455c-95eb-4a6fffb27e6e"
   },
   "225ae22e50bd": {
    "cle": "Nutreco (Trouw Nutrition) | Supply Chain Planner",
@@ -2453,6 +2591,14 @@
    "retenue": true,
    "score": 74,
    "url": "jobs.smartrecruiters.com/AveryDennison/744000165784659-european-graduate-program-finance"
+  },
+  "28cd6f810be8": {
+   "cle": "El Corte Inglés | Gestor/a EEDD (marketplace brands)",
+   "date": "2026-12-29",
+   "raison": "Marketplace account operations rather than supply chain planning.",
+   "retenue": false,
+   "score": 34,
+   "url": "freehire.me/jobs/gestor-eedd-elcorteingles-rjtjs767"
   },
   "28e786f51ff9": {
    "cle": "Michael Page (unnamed FMCG ingredients producer) | Productieplanner (Production Planner)",
@@ -2638,6 +2784,14 @@
    "score": 68,
    "url": "michaelpage.es/job-detail/commercial-finance-analyst-junior/ref/jn-122026-7169501"
   },
+  "3635be5a54f8": {
+   "cle": "Bacardi | Demand Planner, Distributor Markets EUR CoE",
+   "date": "2026-12-29",
+   "raison": "Very relevant content, but probably a stretch with about 1 year of experience.",
+   "retenue": true,
+   "score": 64,
+   "url": "bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi/job/Barcelona/Demand-Planner-Distributor-Markets-EUR-CoE_R26_02038"
+  },
   "363704f9755f": {
    "cle": "Eurofins | General Management Traineeship",
    "date": "2026-12-25",
@@ -2790,6 +2944,14 @@
    "score": 55,
    "url": "maersk.wd3.myworkdayjobs.com/Maersk_Manual/job/Spain-Madrid-Madrid-28223/Finance-Business-Partner_R193022-2"
   },
+  "404e5338bf3f": {
+   "cle": "KPMG | Graduate Program - FS Strategy - September 2027",
+   "date": "2026-12-29",
+   "raison": "Rejected: the posting targets final-year students (\"estudiantes de último curso\").",
+   "retenue": false,
+   "score": 40,
+   "url": "carreras.kpmg.es/job/Madrid-Graduate-Program-FS-Strategy-Septiembre-2027-28046/1468190033"
+  },
   "42979ce14654": {
    "cle": "EPSA Procurement NL | Junior Procurement Consultant",
    "date": "2026-12-24",
@@ -2797,6 +2959,14 @@
    "retenue": true,
    "score": 57,
    "url": "freehire.me/jobs/junior-procurement-consultant-epsa-procurement-nl-zttykemf"
+  },
+  "42a7cf6aa1f5": {
+   "cle": "Brooks Running | Footwear Supply Planner EMEA (1-year contract)",
+   "date": "2026-12-29",
+   "raison": "Rejected: the official page says the job has been filled.",
+   "retenue": false,
+   "score": 30,
+   "url": "careers.brooksrunning.com/us/en/job/BRKBRSUSP100089EXTERNALENUS"
   },
   "4302af60e1e1": {
    "cle": "Philips | Supply Chain Engineer (Specialist) - fixed term contract",
@@ -2878,6 +3048,14 @@
    "score": 50,
    "url": "freehire.me/jobs/junior-category-manager-procurement-huizen-32-40-uur-jobs-lidl-zvb5uh2e"
   },
+  "48186c1abd7b": {
+   "cle": "El Corte Inglés | Ecommerce Omnichannel Operations",
+   "date": "2026-12-29",
+   "raison": "Very relevant content, but probably mid-level (3+ years) and needs SQL.",
+   "retenue": true,
+   "score": 55,
+   "url": "freehire.me/jobs/ecommerce-omnichannel-operations-elcorteingles-zipiuosh"
+  },
   "48cad661fb9b": {
    "cle": "Ahold Delhaize | Specialist Regional Category Lead NLD (Technology Sourcing Specialist)",
    "date": "2026-12-22",
@@ -2885,6 +3063,14 @@
    "retenue": true,
    "score": 55,
    "url": "nl.linkedin.com/jobs/view/specialist-regional-category-lead-nld-at-ahold-delhaize-4492596896"
+  },
+  "4932a2561a5c": {
+   "cle": "Repsol | Técnico/a Herramientas Comerciales (Temporal)",
+   "date": "2026-12-29",
+   "raison": "A junior-looking Madrid role, but it is sales operations and tooling rather than one of your three target families, so it scores low.",
+   "retenue": false,
+   "score": 38,
+   "url": "freehire.me/jobs/tecnico-a-herramientas-comerciales-temporal-repsol-pvi5hzis"
   },
   "4994523d3980": {
    "cle": "El Corte Inglés | Analista de Negocio (eCommerce)",
@@ -3142,6 +3328,14 @@
    "score": 48,
    "url": "freehire.me/jobs/logistiek-coordinator-royal-den-hartogh-logistics-ppwajzzx"
   },
+  "5c80782d032e": {
+   "cle": "Mahou San Miguel | Analista Delivery",
+   "date": "2026-12-29",
+   "raison": "Rejected: requires at least 5 years of technology project experience with ERP and EDI.",
+   "retenue": false,
+   "score": 15,
+   "url": "freehire.me/jobs/analista-delivery-mahou-san-miguel-xsis45r6"
+  },
   "5cf1e67663e5": {
    "cle": "Undutchables (unnamed client) | Buyer (French & Dutch B2)",
    "date": "2026-12-25",
@@ -3270,6 +3464,14 @@
    "score": 42,
    "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Supply-Chain-Project-Coordinator_J-00333236-1"
   },
+  "65f619970fbf": {
+   "cle": "Döhler | Demand Planner",
+   "date": "2026-12-29",
+   "raison": "Good function, but the 3-5 year requirement is a clear gap.",
+   "retenue": false,
+   "score": 48,
+   "url": "freehire.me/jobs/demand-planner-dohlergmbh-rlvmd6rx"
+  },
   "65ffc2f00e99": {
    "cle": "Verisure España | Analista de Estrategia de Negocio",
    "date": "2026-12-25",
@@ -3285,6 +3487,14 @@
    "retenue": false,
    "score": 35,
    "url": "freehire.me/jobs/supply-planner-hal-allergy-group-yp36bh64"
+  },
+  "6724b10937c7": {
+   "cle": "Maersk | Business Operations & Data Analyst",
+   "date": "2026-12-29",
+   "raison": "Rejected: the posting asks for about 5 years of relevant experience.",
+   "retenue": false,
+   "score": 35,
+   "url": "maersk.wd3.myworkdayjobs.com/Maersk_Careers/job/Netherlands-Rotterdam-3011-XB/Business-Operations---Data-Analyst_R207157"
   },
   "67349fc7d73c": {
    "cle": "Stryker | Junior FP&A Analyst",
@@ -3357,6 +3567,14 @@
    "retenue": false,
    "score": 25,
    "url": "freehire.me/jobs/fp-a-analyst-saeta-yield-zhfxw5we"
+  },
+  "6ad446bae903": {
+   "cle": "Havas Media Network | Junior Financial Controller",
+   "date": "2026-12-29",
+   "raison": "Madrid location helps, but the 3-year requirement and accounting content lower it.",
+   "retenue": false,
+   "score": 45,
+   "url": "freehire.me/jobs/junior-financial-controller-havas-media-network-espana-uy5o5pv6"
   },
   "6b53a8a1f3c7": {
    "cle": "DFE Pharma (FrieslandCampina) | Demand Planner",
@@ -3870,6 +4088,22 @@
    "score": 45,
    "url": "jobs.telefonica.com/job/MADRID-Analista-BI-Junior/1467739533"
   },
+  "8b6916ccf8fb": {
+   "cle": "Lectus Recruitment (for a textile company) | Junior Buyer - Textile",
+   "date": "2026-12-29",
+   "raison": "Junior level, but the mandatory textile experience makes it unlikely.",
+   "retenue": false,
+   "score": 46,
+   "url": "freehire.me/jobs/junior-buyer-sector-textil-lectus-recruitment-lx2bmitx"
+  },
+  "8daaff39cad4": {
+   "cle": "Bacardi | Supply Planner Europe CoE",
+   "date": "2026-12-29",
+   "raison": "Strong supply planning fit with no stated years requirement, held back by the SAP and hands-on planning expectations.",
+   "retenue": true,
+   "score": 70,
+   "url": "bacardi.wd3.myworkdayjobs.com/Jobs_Bacardi/job/Barcelona/Supply-Planner-Europe-CoE_R26_02030-1"
+  },
   "8e8bdc9188db": {
    "cle": "Coolblue | Transport Planner",
    "date": "2026-12-22",
@@ -3973,6 +4207,14 @@
    "retenue": true,
    "score": 58,
    "url": "nl.action.jobs/en/jobs/commercial-planner-e82893"
+  },
+  "954f9fba60cc": {
+   "cle": "Henkel | Network Supply Planner (Adhesive Technologies)",
+   "date": "2026-12-29",
+   "raison": "Good planning role at a likely junior-to-mid level, but its exact requirements are unconfirmed.",
+   "retenue": true,
+   "score": 67,
+   "url": "henkel.csod.com/ux/ats/careersite/1/home/requisition/90948"
   },
   "9564eb22f093": {
    "cle": "Danone | Buyer Professional Services & Topline Benelux",
@@ -4142,6 +4384,14 @@
    "score": 72,
    "url": "freehire.me/jobs/junior-financial-analyst-booking-com-7hivltaw"
   },
+  "a04c57e95837": {
+   "cle": "Freudenberg | Production Junior Supply Chain Manager",
+   "date": "2026-12-29",
+   "raison": "The experience and Dutch requirements make it a weak chance.",
+   "retenue": false,
+   "score": 40,
+   "url": "freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Arnhem/Production-Junior-Supply-Chain-Manager--f-m-d----Full-time-or-Part-time_R_00110073"
+  },
   "a12a3421b4c9": {
    "cle": "AB InBev | Supply Chain Management Traineeship Graduate Programme (SMT) - Spain, Canary Islands",
    "date": "2026-12-23",
@@ -4237,6 +4487,14 @@
    "retenue": true,
    "score": 66,
    "url": "careers.unilever.com/en/job/catalonia/repacking-specialist/34155/104918720272"
+  },
+  "a4dd23053e8c": {
+   "cle": "Bunge | Supply Chain Analyst (Madrid & Barcelona)",
+   "date": "2026-12-29",
+   "raison": "Relevant content, but it is a talent pool asking for more experience than you have.",
+   "retenue": false,
+   "score": 50,
+   "url": "jobs.bunge.com/job/Sant-Just-Desvern-Supply-Chain-Analyst-%28Madrid-&-Barcelona%29-B-08960/1465221533"
   },
   "a533b9df523a": {
    "cle": "Tony's Chocolonely | Demand Planner",
@@ -4430,6 +4688,14 @@
    "score": 0,
    "url": "freehire.me/jobs/demand-planner-junior-cecotec-lfer4kim"
   },
+  "b58189cc04a2": {
+   "cle": "Mango | Junior Buyer Tejidos (Fabric Buyer)",
+   "date": "2026-12-29",
+   "raison": "Procurement role, but the specialised fabric-buying experience is missing from your profile.",
+   "retenue": false,
+   "score": 42,
+   "url": "mango.wd3.myworkdayjobs.com/Mango_Work_Your_Passion/job/Palau-solit-i-Plegamans-Catalonia-Spain/JUNIOR-BUYER-TEJIDOS_JR147333-1"
+  },
   "b5c1e5a00af9": {
    "cle": "BBVA | Profitability Management Associate",
    "date": "2026-12-26",
@@ -4517,6 +4783,14 @@
    "retenue": true,
    "score": 62,
    "url": "freehire.me/jobs/tecnico-de-compras-temporal-h-m-x-elcorteingles-pycirgzt"
+  },
+  "c13856ba8b59": {
+   "cle": "PwC Netherlands | Associate Consultant - Supply Chain & Procurement - CIPS",
+   "date": "2026-12-29",
+   "raison": "Rejected: the official page says the position has been filled.",
+   "retenue": false,
+   "score": 30,
+   "url": "jobs.pwc.nl/nl/nl/job/PNFPNAGB747442WDEXTERNALNLNL"
   },
   "c1dcb771aaf1": {
    "cle": "Inditex | Comprador/a Tejidos Zara Man (Fabric Buyer)",
@@ -4726,6 +5000,14 @@
    "score": 40,
    "url": "jobs.joinimagine.com/companies/loreal-2/jobs/90196695-demand-planner"
   },
+  "d0272cf14c39": {
+   "cle": "SIRE Life Sciences (recruiter, food industry client) | Supply Planner",
+   "date": "2026-12-29",
+   "raison": "Relevant planning role, lowered mainly for the fluent Dutch requirement.",
+   "retenue": false,
+   "score": 50,
+   "url": "freehire.me/jobs/supply-planner-sire-life-sciences-sxhbqhag"
+  },
   "d09357eea9a5": {
    "cle": "Glovo | Commercial Strategy Analyst - Spain",
    "date": "2026-12-24",
@@ -4757,6 +5039,14 @@
    "retenue": false,
    "score": 0,
    "url": "freehire.me/jobs/strategy-analyst-madrid-or-barcelona-part-time-or-full-time-miebach-consulting-pyedb25l"
+  },
+  "d21cb9dd29c7": {
+   "cle": "Elecnor | Controller Junior",
+   "date": "2026-12-29",
+   "raison": "Accessible controlling role, limited by the location and some accounting duties.",
+   "retenue": false,
+   "score": 54,
+   "url": "freehire.me/jobs/controller-junior-h-m-elecnor-group-s2owfcod"
   },
   "d34090a5ad64": {
    "cle": "The Magnum Ice Cream Company | Demand Planner Specialist",
@@ -5070,6 +5360,14 @@
    "score": 55,
    "url": "metyis.com/job/strategy-execution-analyst-junior-amsterdam"
   },
+  "e99f6618438e": {
+   "cle": "El Corte Inglés | Textile Buyer (Cotton Juice: pyjamas, underwear, hosiery)",
+   "date": "2026-12-29",
+   "raison": "A purchasing role in Madrid, but it expects textile buying experience you don't have.",
+   "retenue": false,
+   "score": 46,
+   "url": "freehire.me/jobs/textile-buyer-el-corte-ingles-uhgyfwez"
+  },
   "ea79dbf211bc": {
    "cle": "Brunswick | Supply Planner, EMEA",
    "date": "2026-12-26",
@@ -5174,6 +5472,14 @@
    "score": 52,
    "url": "jobijoba.es/oferta-empleo/69/8c3d52e4a7a62a4c9cfda3667f8ec821"
   },
+  "f05ad77ac90a": {
+   "cle": "Casa Tarradellas | Comprador/a Packaging (Packaging Buyer)",
+   "date": "2026-12-29",
+   "raison": "Solid procurement role, but the experience requirement and location weigh it down.",
+   "retenue": false,
+   "score": 52,
+   "url": "casatarradellas.factorial.es/job_posting/comprador-a-packaging-339786"
+  },
   "f0c4025559db": {
    "cle": "Pernod Ricard | Junior Finance Analyst",
    "date": "2026-12-27",
@@ -5197,6 +5503,14 @@
    "retenue": false,
    "score": 45,
    "url": "ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Central-Functions-Controller_JR10443813"
+  },
+  "f416e401865a": {
+   "cle": "Arc'teryx | Omni Inventory Planner, Supply Chain EMEA",
+   "date": "2026-12-29",
+   "raison": "Right function and city, but the experience bar is likely above yours.",
+   "retenue": false,
+   "score": 52,
+   "url": "freehire.me/jobs/omni-inventory-planner-supply-chain-emea-m-w-d-arc-teryx-equipment-tqe6pro4"
   },
   "f44481ecbd10": {
    "cle": "Coolblue | Proces Owner (logistics)",
