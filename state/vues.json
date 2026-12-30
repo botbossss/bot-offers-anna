@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 3,
+ "rotation": 1,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -405,6 +405,21 @@
    "carrieres": "https://empleo.leroymerlin.es/jobs",
    "nom": "Leroy Merlin España",
    "pourquoi": "Madrid-area supply chain, S&OP and demand planning teams."
+  },
+  {
+   "carrieres": "https://careers.prodrive-technologies.com/",
+   "nom": "Prodrive Technologies",
+   "pourquoi": "High-tech manufacturer in Eindhoven with many supply chain vacancies in English, including junior demand planning and sourcing."
+  },
+  {
+   "carrieres": "https://www.werkenbijlidl.nl/",
+   "nom": "Lidl Netherlands",
+   "pourquoi": "Retailer with junior procurement, category and logistics traineeship openings."
+  },
+  {
+   "carrieres": "https://www.enerpactoolgroup.com/careers/",
+   "nom": "Enerpac Tool Group",
+   "pourquoi": "Industrial company with a supply chain and procurement team in Alcobendas (Madrid)."
   }
  ],
  "telegram_messages": {
@@ -1288,6 +1303,16 @@
    "score": 55,
    "titre": "Junior Purchaser (Junior Inkoper)"
   },
+  "189": {
+   "contrat": "cdi",
+   "entreprise": "Prodrive Technologies",
+   "id": "082974a2859e",
+   "lieu": "Eindhoven (Son)",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 82,
+   "titre": "Junior Demand Planner (Power Conversion / Peblar)"
+  },
   "19": {
    "contrat": "cdd",
    "entreprise": "YETI",
@@ -1297,6 +1322,56 @@
    "pays": "Netherlands",
    "score": 70,
    "titre": "Inventory Control Analyst (1 Year Cover)"
+  },
+  "190": {
+   "contrat": "cdi",
+   "entreprise": "Prodrive Technologies",
+   "id": "c1186d3b2cdb",
+   "lieu": "Eindhoven",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 79,
+   "titre": "Sourcing Coordinator"
+  },
+  "191": {
+   "contrat": "cdi",
+   "entreprise": "Enerpac Tool Group",
+   "id": "7281cb3c7371",
+   "lieu": "Alcobendas (Madrid)",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 72,
+   "titre": "Buyer"
+  },
+  "192": {
+   "contrat": "cdi",
+   "entreprise": "ASML",
+   "id": "4e0e33b91e68",
+   "lieu": "Veldhoven",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 63,
+   "titre": "Operational Production Planner"
+  },
+  "193": {
+   "contrat": "cdi",
+   "entreprise": "The WellGear Group",
+   "id": "7b4676e95c6f",
+   "lieu": "Assen",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 60,
+   "titre": "Supply Chain Planner"
+  },
+  "194": {
+   "contrat": "cdi",
+   "entreprise": "Allianz",
+   "id": "02db59d5d915",
+   "lieu": "Madrid",
+   "niveau": 2,
+   "pays": "Spain",
+   "score": 55,
+   "titre": "Data Analyst - Market Management & Strategy"
   },
   "20": {
    "contrat": "cdi",
@@ -2159,6 +2234,14 @@
    "score": 55,
    "url": "jobs.siemens.com/en_US/externaljobs/JobDetail/525595"
   },
+  "02db59d5d915": {
+   "cle": "Allianz | Data Analyst - Market Management & Strategy",
+   "date": "2026-12-30",
+   "raison": "Madrid strategy-adjacent job, but its SQL and analytics requirements make the fit only partial.",
+   "retenue": true,
+   "score": 55,
+   "url": "freehire.me/jobs/data-analyst-market-management-strategy-allianz-73gmnj2b"
+  },
   "03e862c3b591": {
    "cle": "Nestlé | Supply Chain Analytics Specialist, Purina EUR",
    "date": "2026-12-23",
@@ -2238,6 +2321,14 @@
    "retenue": false,
    "score": 25,
    "url": "job-boards.greenhouse.io/adyen/jobs/8360175"
+  },
+  "082974a2859e": {
+   "cle": "Prodrive Technologies | Junior Demand Planner (Power Conversion / Peblar)",
+   "date": "2026-12-30",
+   "raison": "A real junior demand planning job in English that matches your degree; only the city keeps it from scoring higher.",
+   "retenue": true,
+   "score": 82,
+   "url": "careers.prodrive-technologies.com/vacancies/junior-demand-planner-power-conversion"
   },
   "0833af8a9e42": {
    "cle": "Bosch (Fábrica Madrid) | Product Planner",
@@ -2414,6 +2505,14 @@
    "retenue": false,
    "score": 35,
    "url": "nl.linkedin.com/jobs/view/epm-business-analyst-at-ahold-delhaize-4495925681"
+  },
+  "12dd1d316291": {
+   "cle": "Sunware | Supply Chain Planner",
+   "date": "2026-12-30",
+   "raison": "Both the 3 years required and the Dutch requirement weigh against it.",
+   "retenue": false,
+   "score": 45,
+   "url": "freehire.me/jobs/supply-chain-planner-sunware-gblwnxtm"
   },
   "13ad4dd4c29f": {
    "cle": "Unnamed tank container transport company (Rotterdam) | Junior Transportplanner",
@@ -3279,6 +3378,14 @@
    "score": 30,
    "url": "vacancy.vyeprofessionals.com/vacancies/vacancy-supply-chain-analyst-amsterdam-101484-31.html"
   },
+  "4653f56c057a": {
+   "cle": "ASML | Warehousing Data Analyst",
+   "date": "2026-12-30",
+   "raison": "Rejected: requires at least 5 years of experience.",
+   "retenue": false,
+   "score": 20,
+   "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Eindhoven-Netherlands/Warehousing-Data-Analyst_J-00361762"
+  },
   "46cd697d8d2b": {
    "cle": "Procter & Gamble | International Transport Operations Planner (m/f/x)",
    "date": "2026-12-23",
@@ -3310,6 +3417,14 @@
    "retenue": true,
    "score": 55,
    "url": "freehire.me/jobs/ecommerce-omnichannel-operations-elcorteingles-zipiuosh"
+  },
+  "4884aeb4ca7c": {
+   "cle": "Stedin | Supply Planner",
+   "date": "2026-12-30",
+   "raison": "Interesting S&OP job near Rotterdam, but 3+ years of supply chain experience puts it out of easy reach.",
+   "retenue": false,
+   "score": 48,
+   "url": "freehire.me/jobs/supply-planner-stedin-ftv3htb6"
   },
   "48cad661fb9b": {
    "cle": "Ahold Delhaize | Specialist Regional Category Lead NLD (Technology Sourcing Specialist)",
@@ -3390,6 +3505,14 @@
    "retenue": true,
    "score": 61,
    "url": "coolblue.nl/vacatures/procurement-specialist-indirects"
+  },
+  "4e0e33b91e68": {
+   "cle": "ASML | Operational Production Planner",
+   "date": "2026-12-30",
+   "raison": "A realistic junior planning entry point at ASML, held back by the shift work, the operational scope and the location.",
+   "retenue": true,
+   "score": 63,
+   "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Operational-Production-Planner_J-00352347-1"
   },
   "4ece5e7afac3": {
    "cle": "Onstream Group | Junior Group Financial Controller",
@@ -3494,6 +3617,14 @@
    "retenue": true,
    "score": 58,
    "url": "jobs.telefonica.com/job/MADRID-Especialista-en-Estrategia-Corporativa/1458442433"
+  },
+  "550dc2e490ce": {
+   "cle": "Maersk | Transport Coordinator - Germany/Switzerland/US Military",
+   "date": "2026-12-30",
+   "raison": "A real logistics job in Rotterdam, but it is operational and requires fluent Dutch, so the score is low.",
+   "retenue": false,
+   "score": 40,
+   "url": "freehire.me/jobs/transport-coordinator-germany-switzerland-us-military-maersk-4q2sem44"
   },
   "558afafd8325": {
    "cle": "Decathlon | Warehouse Managers on Inbound & Safety or on Outbound & OEA (Responsable Logístico/a) - EDC Barcelona",
@@ -4023,6 +4154,14 @@
    "score": 75,
    "url": "jobs.hollister.com/Hollister/job/Roosendaal-Supply-Network-Planner-NL-4879/1460931000"
   },
+  "7281cb3c7371": {
+   "cle": "Enerpac Tool Group | Buyer",
+   "date": "2026-12-30",
+   "raison": "Accessible purchasing job in Madrid in your languages, though it expects some hands-on ERP purchasing experience.",
+   "retenue": true,
+   "score": 72,
+   "url": "freehire.me/jobs/buyer-enerpac-tool-group-corporation-j2l4yeo5"
+  },
   "733a2265cb77": {
    "cle": "Amazon | Early Talent - Area/Shift Manager (Madrid)",
    "date": "2026-12-22",
@@ -4127,6 +4266,14 @@
    "score": 68,
    "url": "careers.aholddelhaize.com/young-professionals/traineeships"
   },
+  "7a127c42bd65": {
+   "cle": "Prodrive Technologies | Production Planner Assembly",
+   "date": "2026-12-30",
+   "raison": "Scored low because it asks for 3 years of supply chain experience; the Junior Demand Planner at the same company is a much better bet.",
+   "retenue": false,
+   "score": 47,
+   "url": "careers.prodrive-technologies.com/vacancies/production-planner-assembly"
+  },
   "7a1cadd78c42": {
    "cle": "Michael Page (unnamed manufacturer, Madrid) | Logistics Coordinator",
    "date": "2026-12-27",
@@ -4150,6 +4297,14 @@
    "retenue": false,
    "score": 0,
    "url": "jobs.kerry.com/us/en/job/66997/Kerry-Graduate-Programme-2027-Supply-Chain"
+  },
+  "7b4676e95c6f": {
+   "cle": "The WellGear Group | Supply Chain Planner",
+   "date": "2026-12-30",
+   "raison": "Attainable planning and purchasing job, held back by the remote city and the operational, vocational-level profile.",
+   "retenue": true,
+   "score": 60,
+   "url": "freehire.me/jobs/supply-chain-planner-the-wellgear-group-5rmjr3y6"
   },
   "7c125deaf904": {
    "cle": "Puig | Data Analytics Demand Planning Graduate",
@@ -4222,6 +4377,14 @@
    "retenue": false,
    "score": 40,
    "url": "freehire.me/jobs/supply-chain-trainee-graduate-program-obramat-2jjc6rxi"
+  },
+  "7ff11acf25c9": {
+   "cle": "Santander | M&A Analyst (Energy) - SCIB",
+   "date": "2026-12-30",
+   "raison": "Low score: it is an investment banking deal role that expects prior M&A experience.",
+   "retenue": false,
+   "score": 28,
+   "url": "freehire.me/jobs/m-a-analyst-energy-scib-santander-knyu57gi"
   },
   "8053155c428a": {
    "cle": "Innovamat | Junior FP&A Analyst",
@@ -4599,6 +4762,14 @@
    "score": 56,
    "url": "workopia.io/jobs/8d5233ee5c80a4428c4c6b9aab86999f"
   },
+  "96006003b2b5": {
+   "cle": "Lidl Netherlands | Logistics Management Traineeship (distribution centre Etten-Leur)",
+   "date": "2026-12-30",
+   "raison": "Rejected: it trains you to manage warehouse floor operations, which is outside your target roles.",
+   "retenue": false,
+   "score": 35,
+   "url": "werkenbijlidl.nl/jobs/logistiek-management-traineeship-etten-leur-32-40-uur-etten-leur-768843"
+  },
   "9615a0916427": {
    "cle": "Inditex | Compras Zara Kids (Buyer)",
    "date": "2026-12-24",
@@ -4735,6 +4906,14 @@
    "score": 76,
    "url": "jobs.smartrecruiters.com/BradyCorporation3/3743990017625646--demand-planner"
   },
+  "9c6d9e5df00d": {
+   "cle": "ASML | Financial controller - inventory",
+   "date": "2026-12-30",
+   "raison": "Rejected: requires about 5 to 8 years of experience.",
+   "retenue": false,
+   "score": 20,
+   "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Financial-controller---inventory_J-00357344"
+  },
   "9d7fdb5482b5": {
    "cle": "ING | Sourcing and Category Manager Professional Services",
    "date": "2026-12-23",
@@ -4830,6 +5009,14 @@
    "retenue": false,
    "score": 38,
    "url": "freehire.me/jobs/insurance-associate-booking-com-4hlwfptx"
+  },
+  "a309869db77a": {
+   "cle": "Prodrive Technologies | Supply Chain Engineer, Production Planning",
+   "date": "2026-12-30",
+   "raison": "Rejected: 4 to 7 years of experience required.",
+   "retenue": false,
+   "score": 25,
+   "url": "careers.prodrive-technologies.com/vacancies/supply-chain-engineer-production-planning"
   },
   "a33d6bf3d1bc": {
    "cle": "El Corte Inglés | Program Manager (procurement digital transformation)",
@@ -5199,6 +5386,14 @@
    "score": 62,
    "url": "coolblue.nl/vacatures/junior-supply-chain-planner"
   },
+  "c1186d3b2cdb": {
+   "cle": "Prodrive Technologies | Sourcing Coordinator",
+   "date": "2026-12-30",
+   "raison": "Good entry-level procurement job in English with a clear 0-2 years requirement.",
+   "retenue": true,
+   "score": 79,
+   "url": "careers.prodrive-technologies.com/vacancies/sourcing-coordinator"
+  },
   "c1250f19447e": {
    "cle": "El Corte Inglés | Técnico de Compras Temporal (H/M/X)",
    "date": "2026-12-24",
@@ -5326,6 +5521,14 @@
    "retenue": false,
    "score": 30,
    "url": "fastretailing.wd3.myworkdayjobs.com/en-US/graduates_eu_Uniqlo/job/UNIQLO-Management-Candidate-Graduate-Programme--Netherlands-2027_R00000004183599"
+  },
+  "ca33db5177b5": {
+   "cle": "HelloFresh | Supply Chain Planner (f/m/x)",
+   "date": "2026-12-30",
+   "raison": "Rejected: the listing is marked closed since 2 November 2026.",
+   "retenue": false,
+   "score": 20,
+   "url": "freehire.me/jobs/supply-chain-planner-f-m-x-hellofresh-deynxrg2"
   },
   "ca45591b703d": {
    "cle": "Puig | Junior Global Demand Planning Executive",
@@ -5743,6 +5946,14 @@
    "score": 20,
    "url": "jobs.telefonica.com/job/MADRID-%C3%9Anete-al-Equipo-de-Desarrollo-Corporativo-M&A/1461823433"
   },
+  "e5fdbe2155df": {
+   "cle": "HANOS | Supply Chain Planner",
+   "date": "2026-12-30",
+   "raison": "The level fits well, but the excellent-Dutch requirement is a serious obstacle.",
+   "retenue": false,
+   "score": 52,
+   "url": "freehire.me/jobs/supply-chain-planner-werken-bij-hanos-4qritzqd"
+  },
   "e67e2e64bfc8": {
    "cle": "HP | EMEA GSS Digital Enablement Graduate",
    "date": "2026-12-25",
@@ -5822,6 +6033,14 @@
    "retenue": false,
    "score": 35,
    "url": "jobs.picnic.app/nl/vacancies"
+  },
+  "ea40aa2a8095": {
+   "cle": "Johnson Controls | Buyer / Procurement Specialist (Senior Buyer)",
+   "date": "2026-12-30",
+   "raison": "Rejected: the posting asks for procurement experience preferably at Senior Buyer level.",
+   "retenue": false,
+   "score": 30,
+   "url": "freehire.me/jobs/buyer-procurement-specialist-johnson-controls-diklc6qw"
   },
   "ea79dbf211bc": {
    "cle": "Brunswick | Supply Planner, EMEA",

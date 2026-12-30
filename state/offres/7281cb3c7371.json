@@ -1,0 +1,34 @@
+{
+ "titre": "Buyer",
+ "entreprise": "Enerpac Tool Group",
+ "lieu": "Alcobendas (Madrid)",
+ "pays": "Spain",
+ "url": "https://freehire.me/jobs/buyer-enerpac-tool-group-corporation-j2l4yeo5",
+ "source": "web:freehire.me",
+ "contrat": "cdi",
+ "score": 72,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Buyer supporting procurement for Enerpac's Madrid operations. You issue and follow purchase orders, collect supplier quotes, track deliveries, keep ERP purchasing data and handle customs and cross-border paperwork. You also support supplier performance and cost reduction.",
+ "raisons": [
+  "Procurement role in the Madrid area",
+  "Spanish and English working proficiency, both fluent for you",
+  "No years of experience stated and not labelled senior",
+  "Hybrid with one day from home"
+ ],
+ "alertes": [
+  "Asks for previous experience in purchasing or supply chain and with purchase orders in an ERP/MRP system",
+  "Found on an aggregator (marked open); the official posting was not found",
+  "Contract type not stated"
+ ],
+ "verdict": "Accessible purchasing job in Madrid in your languages, though it expects some hands-on ERP purchasing experience.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": "https://freehire.me/api/v1/go/buyer-enerpac-tool-group-corporation-j2l4yeo5?src=web"
+ },
+ "id": "7281cb3c7371",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 194
+}
