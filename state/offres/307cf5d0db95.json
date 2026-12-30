@@ -1,0 +1,34 @@
+{
+ "titre": "Materiaal Planner (Material Planner)",
+ "entreprise": "Michael Page (unnamed company, Delft)",
+ "lieu": "Delft",
+ "pays": "Netherlands",
+ "url": "https://www.michaelpage.nl/job-detail/materiaal-planner/ref/jn-122026-7169900",
+ "source": "web:michaelpage.nl",
+ "contrat": "cdi",
+ "score": 62,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Permanent material planner role in a production environment. You build and optimise material plans, run MRP analyses in SAP, watch safety stock and coordinate lead times with suppliers. EUR 3,600-4,900 gross per month.",
+ "raisons": [
+  "Supply planning role (priority 1) matching her Supply Chain specialisation",
+  "Only good English is listed as a language requirement",
+  "Permanent, full-time"
+ ],
+ "alertes": [
+  "Asks for experience in material, supply or production planning and with ERP/MRP (preferably SAP); no number of years given, and her experience is in FP&A",
+  "Posting is written in Dutch, so Dutch may matter in practice",
+  "Delft is not one of the priority cities (close to Rotterdam)",
+  "Employer is not named"
+ ],
+ "verdict": "Good planning role asking only for English, held back by the planning and SAP experience it expects.",
+ "duree": "permanent",
+ "langue": "nl",
+ "candidature": {
+  "url": null
+ },
+ "id": "307cf5d0db95",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 187
+}
