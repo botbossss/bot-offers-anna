@@ -1,0 +1,33 @@
+{
+ "titre": "Material Planner",
+ "entreprise": "Sire Search (food company client)",
+ "lieu": "Haps",
+ "pays": "Netherlands",
+ "url": "https://www.sire-search.com/job/59903-material-planner-haps-noord-brabant/",
+ "source": "web:sire-search.com",
+ "contrat": "cdd",
+ "score": 70,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Material planning role in a food / FMCG environment in Haps, recruited by Sire Search. You plan material availability and coordinate with several stakeholders. The work relies on Excel and ERP or reporting tools.",
+ "raisons": [
+  "Core supply planning role",
+  "Only initial experience (internship or similar) asked",
+  "English is the working requirement; Dutch is only a strong advantage"
+ ],
+ "alertes": [
+  "Haps is a small town in North Brabant, far from Amsterdam and Rotterdam",
+  "Onsite work required",
+  "Contract type and duration not stated; client not named"
+ ],
+ "verdict": "Good entry-level planning role, held back by the location and the unclear contract.",
+ "duree": "not specified",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "21a696e5ecef",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 201
+}
