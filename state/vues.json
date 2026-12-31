@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 2,
+ "rotation": 3,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -435,6 +435,21 @@
    "carrieres": "https://jobs.sanofi.com/en/early-careers-spain",
    "nom": "Sanofi Spain",
    "pourquoi": "12-month graduate programme with a supply chain track (Madrid or Barcelona), selection from April."
+  },
+  {
+   "carrieres": "https://careers.starkfuture.com/jobs",
+   "nom": "Stark Future",
+   "pourquoi": "Electric motorcycle scale-up near Barcelona with junior planning and purchasing openings, working in English."
+  },
+  {
+   "carrieres": "https://careers.nutreco.com/young-professional-program",
+   "nom": "Nutreco (Trouw Nutrition)",
+   "pourquoi": "18-month Supply Chain Young Professional Programme starting April 2027, hiring in Spain and the Netherlands; it asks for a master's degree and no open vacancy could be confirmed."
+  },
+  {
+   "carrieres": "https://careers.innocentdrinks.co.uk/netherlands",
+   "nom": "innocent drinks",
+   "pourquoi": "Rotterdam factory with planning and buying roles."
   }
  ],
  "telegram_messages": {
@@ -1467,6 +1482,36 @@
    "pays": "Netherlands",
    "score": 64,
    "titre": "Inbound Materials Planner"
+  },
+  "204": {
+   "contrat": "graduate",
+   "entreprise": "Puig",
+   "id": "bbc4bd2d5c9b",
+   "lieu": "Barcelona",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 77,
+   "titre": "Delivery Monitoring and Planning Graduate"
+  },
+  "205": {
+   "contrat": "cdd",
+   "entreprise": "Airbus",
+   "id": "151700c0f043",
+   "lieu": "Getafe (Madrid)",
+   "niveau": 3,
+   "pays": "Spain",
+   "score": 68,
+   "titre": "C295 Program Finance Controller (Temp Agency)"
+  },
+  "206": {
+   "contrat": "cdi",
+   "entreprise": "Stark Future",
+   "id": "64938d0441b7",
+   "lieu": "Sant Boi de Llobregat (Barcelona area)",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 64,
+   "titre": "Planning & Order Specialist"
   },
   "21": {
    "contrat": "cdi",
@@ -2655,6 +2700,14 @@
    "score": 70,
    "url": "freehire.me/jobs/inventory-control-analyst-1-year-cover-yeticoolers-xkjxqhpu"
   },
+  "151700c0f043": {
+   "cle": "Airbus | C295 Program Finance Controller (Temp Agency)",
+   "date": "2026-12-31",
+   "raison": "A solid FP&A role in Madrid that is open for applications, held below 70 by the agency contract and the unclear seniority.",
+   "retenue": true,
+   "score": 68,
+   "url": "ag.wd3.myworkdayjobs.com/Airbus/job/Getafe-Area/C295-Program-Finance-Controller--Temp-Agency-_JR10454646"
+  },
   "15315b5680a8": {
    "cle": "British American Tobacco | Global Graduate in Finance",
    "date": "2026-12-23",
@@ -3062,6 +3115,14 @@
    "retenue": true,
    "score": 58,
    "url": "jobs.smartrecruiters.com/AveryDennison/744000168871879-purchaser-and-inventory-controller"
+  },
+  "2a7999f799ad": {
+   "cle": "Fever | Business Operations Associate - M&A",
+   "date": "2026-12-31",
+   "raison": "Rejected: requires 3-5 years of experience in consulting, business operations or analytics, plus an engineering degree.",
+   "retenue": false,
+   "score": 40,
+   "url": "boards-api.greenhouse.io/v1/boards/feverup/jobs/5082920101"
   },
   "2ae1c7988cc7": {
    "cle": "Danone | Assistant Purchaser (F/M)",
@@ -4023,6 +4084,14 @@
    "score": 62,
    "url": "freehire.me/jobs/junior-financial-analyst-segway-ninebot-europe-lbw43ynh"
   },
+  "64938d0441b7": {
+   "cle": "Stark Future | Planning & Order Specialist",
+   "date": "2026-12-31",
+   "raison": "A good planning role with matching languages, held back by the Barcelona location and a strong order-management component.",
+   "retenue": true,
+   "score": 64,
+   "url": "careers.starkfuture.com/jobs/8615002-planning-order-specialist"
+  },
   "64b099909b0e": {
    "cle": "Sandoz | Supply Planner, Netherlands",
    "date": "2026-12-23",
@@ -4254,6 +4323,14 @@
    "retenue": false,
    "score": 62,
    "url": "bbva.wd3.myworkdayjobs.com/es/BBVA/job/CIB-Strategy-Analyst_JR00117328"
+  },
+  "6e5b9f0d45da": {
+   "cle": "JDE Peet's | Allround Planner (Supply Chain)",
+   "date": "2026-12-31",
+   "raison": "Rejected: it does not appear on JDE Peet's official careers job list checked on 31/12/2026, although the aggregator copy still shows it as open.",
+   "retenue": false,
+   "score": 45,
+   "url": "freehire.me/jobs/allround-planner-jde-peet-s-mekxin2j"
   },
   "6f00314de5a7": {
    "cle": "El Corte Inglés | Controller (Business Controller)",
@@ -4695,6 +4772,14 @@
    "score": 45,
    "url": "jobs.joinimagine.com/companies/airbus/jobs/91805734-aggp2027-graduate-supply-chain-quality-manager"
   },
+  "863e38b671de": {
+   "cle": "innocent drinks | Productieplanner",
+   "date": "2026-12-31",
+   "raison": "Right function and city, but fluent Dutch and prior production planning experience are required.",
+   "retenue": false,
+   "score": 48,
+   "url": "careers.innocentdrinks.co.uk/en-gb/job/75871516"
+  },
   "86a7ae8f6f45": {
    "cle": "CoreDux Netherlands | Traineeship Supply Chain Management",
    "date": "2026-12-26",
@@ -4775,6 +4860,14 @@
    "score": 48,
    "url": "job-boards.eu.greenhouse.io/feverup/jobs/5074828101"
   },
+  "8b6131690a5a": {
+   "cle": "Airbus | Logistics Operational Specialists",
+   "date": "2026-12-31",
+   "raison": "Rejected: requires more than 3 years of warehouse management and more than 2 years of team management.",
+   "retenue": false,
+   "score": 25,
+   "url": "ag.wd3.myworkdayjobs.com/Airbus/job/Logistics-Operational-Specialists_JR10459257"
+  },
   "8b6916ccf8fb": {
    "cle": "Lectus Recruitment (for a textile company) | Junior Buyer - Textile",
    "date": "2026-12-29",
@@ -4798,6 +4891,14 @@
    "retenue": true,
    "score": 62,
    "url": "wd1.myworkdaysite.com/nl-NL/recruiting/abinbev/EUR/job/Belgium-Leuven/Supply-Chain-Management-Traineeship-Graduate-Programme--SMT----BeNeLux_30106243"
+  },
+  "8d3a41d58fc7": {
+   "cle": "Airbus | Financial Controller (Air Power Quality)",
+   "date": "2026-12-31",
+   "raison": "Right function and city, but the 3+ years requirement makes it a long shot.",
+   "retenue": false,
+   "score": 48,
+   "url": "freehire.me/jobs/financial-controller-air-power-quality-airbus-spain-m7nlp4jc"
   },
   "8daaff39cad4": {
    "cle": "Bacardi | Supply Planner Europe CoE",
@@ -5030,6 +5131,14 @@
    "retenue": false,
    "score": 42,
    "url": "freehire.me/jobs/junior-financial-controller-greenberg-nielsen-znumqqsc"
+  },
+  "9a4e87330bb2": {
+   "cle": "Lidl Netherlands | Logistiek Management Traineeship (distribution centre Weert)",
+   "date": "2026-12-31",
+   "raison": "A genuine logistics traineeship, but fluent Dutch and a warehouse-centre focus make it a long shot.",
+   "retenue": false,
+   "score": 48,
+   "url": "magnet.me/en/opportunity/1130274/logistiek-management-traineeship-weert--32-40-uur-"
   },
   "9ad02fffe569": {
    "cle": "Zeekr (Geely Holding Group) | Procurement Specialist - Supply Chain System",
@@ -5559,6 +5668,14 @@
    "score": 35,
    "url": "careers.lilly.com/us/en/job/LILLUSR115459EXTERNALENUS"
   },
+  "bbc4bd2d5c9b": {
+   "cle": "Puig | Delivery Monitoring and Planning Graduate",
+   "date": "2026-12-31",
+   "raison": "A real entry-level supply chain graduate role with matching languages; it loses points for being in Barcelona and temporary.",
+   "retenue": true,
+   "score": 77,
+   "url": "jobs.puig.com/job/Barcelona-Delivery-Monitoring-and-Planning-Graduate-B-08902/1462148833"
+  },
   "bc78518d144c": {
    "cle": "GCBE Advanced Solutions | Junior Business Analyst",
    "date": "2026-12-24",
@@ -5998,6 +6115,14 @@
    "retenue": false,
    "score": 52,
    "url": "freehire.me/jobs/supply-planner-goodlife-foods-tj4mwixa"
+  },
+  "dc4dc7f24f23": {
+   "cle": "DHL Supply Chain | Operational Traineeship (MBO4)",
+   "date": "2026-12-31",
+   "raison": "Rejected: a warehouse operations track for MBO graduates that requires Dutch, and the listed selection days (27 May and 1 June) appear to be past.",
+   "retenue": false,
+   "score": 20,
+   "url": "kombijdhl.nl/vacatures/operational-traineeship-nl"
   },
   "dc8b0bca6f4c": {
    "cle": "Uptec | Supply Chain Analyst",
