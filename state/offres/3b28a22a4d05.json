@@ -1,0 +1,33 @@
+{
+ "titre": "Buyer",
+ "entreprise": "ViCentra",
+ "lieu": "Utrecht",
+ "pays": "Netherlands",
+ "url": "https://vicentra.recruitee.com/o/buyer",
+ "source": "web:vicentra.recruitee.com",
+ "contrat": "cdi",
+ "score": 64,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Buyer at a medical-device company, managing the purchasing process from order to delivery for components, consumables and finished goods. You would own a supplier portfolio, negotiate price and lead time, and track supplier KPIs. The role also supports sourcing savings, new supplier onboarding and ERP purchasing data.",
+ "raisons": [
+  "Core supply chain role (purchasing and sourcing), your top priority",
+  "Permanent full-time, hybrid, English only (no Dutch required)",
+  "Supply chain degree is among the preferred backgrounds"
+ ],
+ "alertes": [
+  "No number of years is given, but end-to-end supplier or contract-manufacturer management is expected (mid-level role)",
+  "Advanced Excel and item master data experience requested",
+  "Utrecht, not one of your priority cities"
+ ],
+ "verdict": "A good, open supply chain role with no Dutch requirement, but the supplier-management experience expected makes it a stretch for a junior.",
+ "duree": "permanent",
+ "langue": "en",
+ "candidature": {
+  "url": null
+ },
+ "id": "3b28a22a4d05",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 209
+}

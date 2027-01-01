@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 3,
+ "rotation": 1,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -450,6 +450,26 @@
    "carrieres": "https://careers.innocentdrinks.co.uk/netherlands",
    "nom": "innocent drinks",
    "pourquoi": "Rotterdam factory with planning and buying roles."
+  },
+  {
+   "carrieres": "https://careers.pvh.com/",
+   "nom": "PVH (Tommy Hilfiger / Calvin Klein)",
+   "pourquoi": "Large Amsterdam headquarters that regularly lists junior merchandise and demand planner roles."
+  },
+  {
+   "carrieres": "https://jobs.smartrecruiters.com/AceTate",
+   "nom": "Ace & Tate",
+   "pourquoi": "Amsterdam eyewear brand with demand and supply planning roles, including junior ones in the past."
+  },
+  {
+   "carrieres": "https://empleo.dia.es/jobs",
+   "nom": "Dia",
+   "pourquoi": "Madrid-area retailer (Las Rozas) with demand planning and supply chain analyst roles."
+  },
+  {
+   "carrieres": "https://careers.avoltaworld.com/",
+   "nom": "Avolta",
+   "pourquoi": "Madrid office with supply chain planning and category planning teams."
   }
  ],
  "telegram_messages": {
@@ -1513,6 +1533,26 @@
    "score": 64,
    "titre": "Planning & Order Specialist"
   },
+  "208": {
+   "contrat": "cdi",
+   "entreprise": "Repsol",
+   "id": "0936430ccdb6",
+   "lieu": "Madrid",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 74,
+   "titre": "Gestor/a de Suministro y Logística Energética (híbrido)"
+  },
+  "209": {
+   "contrat": "cdi",
+   "entreprise": "ViCentra",
+   "id": "3b28a22a4d05",
+   "lieu": "Utrecht",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 64,
+   "titre": "Buyer"
+  },
   "21": {
    "contrat": "cdi",
    "entreprise": "Repsol",
@@ -1522,6 +1562,16 @@
    "pays": "Spain",
    "score": 67,
    "titre": "Gestor/a de Planificación y Programación de Ventas"
+  },
+  "210": {
+   "contrat": "cdi",
+   "entreprise": "PFSCM (Partnership for Supply Chain Management)",
+   "id": "c549da5938e2",
+   "lieu": "Woerden",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 58,
+   "titre": "Procurement & Supply Chain Specialist"
   },
   "22": {
    "contrat": "cdi",
@@ -2500,6 +2550,14 @@
    "score": 65,
    "url": "freehire.me/jobs/tecnico-a-junior-de-logistica-y-aprovisionamientos-in-spain-toledo-iberdrola-renewables-diwc4l3e"
   },
+  "0936430ccdb6": {
+   "cle": "Repsol | Gestor/a de Suministro y Logística Energética (híbrido)",
+   "date": "2027-01-01",
+   "raison": "Good Madrid supply planning fit, scored with caution because the official posting, contract and experience level could not be confirmed.",
+   "retenue": true,
+   "score": 74,
+   "url": "jobijoba.es/oferta-empleo/69/87d66b8ae2ad6c86bc19e552894b339c"
+  },
   "0a56fbb58085": {
    "cle": "Astek (for an automotive multinational) | Junior Supply Chain",
    "date": "2026-12-24",
@@ -3428,6 +3486,14 @@
    "score": 36,
    "url": "freehire.me/jobs/junior-financial-controller-marktlink-hcjnbjmp"
   },
+  "3b28a22a4d05": {
+   "cle": "ViCentra | Buyer",
+   "date": "2027-01-01",
+   "raison": "A good, open supply chain role with no Dutch requirement, but the supplier-management experience expected makes it a stretch for a junior.",
+   "retenue": true,
+   "score": 64,
+   "url": "vicentra.recruitee.com/o/buyer"
+  },
   "3c18c5aa3c95": {
    "cle": "Michael Page (unnamed company, Utrecht / Nieuwegein) | Supply Chain Specialist",
    "date": "2026-12-30",
@@ -3467,6 +3533,14 @@
    "retenue": false,
    "score": 22,
    "url": "freehire.me/jobs/fp-a-reporting-and-financial-analyst-baja-maternidad-universidad-europea-lqzfctlc"
+  },
+  "3e6cd16033d0": {
+   "cle": "Workwize | Vendor Specialist (listed as Supplier Specialist)",
+   "date": "2027-01-01",
+   "raison": "Rejected: 4+ years of supplier or purchasing management for IT hardware required.",
+   "retenue": false,
+   "score": 30,
+   "url": "englishjobsinnetherlands.com/job/workwize-supplier-specialist-amsterdam-hybrid-amsterdam-g5034076101-nl"
   },
   "3e9d933926f1": {
    "cle": "Rubix | Junior Supply Planner | Técnico/a de Aprovisionamiento",
@@ -4436,6 +4510,14 @@
    "score": 56,
    "url": "freehire.me/jobs/strategy-analyst-allianz-re3t22a4"
   },
+  "74777c5ec697": {
+   "cle": "Repsol | Especialista en Operaciones y Comercio de GLP",
+   "date": "2027-01-01",
+   "raison": "Partial fit: logistics-related and junior enough, but the degree requirement and trading focus lower the score.",
+   "retenue": false,
+   "score": 52,
+   "url": "jobijoba.es/oferta-empleo/69/614571b5c11d3842192414fac6066e44"
+  },
   "75083ac6e01d": {
    "cle": "Innovamat | Operations Analyst - Supply Chain",
    "date": "2026-12-26",
@@ -4764,6 +4846,14 @@
    "score": 25,
    "url": "freehire.me/jobs/supply-chain-analyst-kws-p5wyrtkd"
   },
+  "858c2fc84e4e": {
+   "cle": "Ace & Tate | Business Planning & Merchandising Specialist",
+   "date": "2027-01-01",
+   "raison": "Rejected: 5+ years of demand planning, buying or merchandising experience required.",
+   "retenue": false,
+   "score": 35,
+   "url": "jobs.smartrecruiters.com/AceTate/744000168890069-business-planning-merchandising-specialist"
+  },
   "85d326732482": {
    "cle": "Airbus | AGGP2027 - Graduate Supply Chain & Quality Manager",
    "date": "2026-12-23",
@@ -4899,6 +4989,14 @@
    "retenue": false,
    "score": 48,
    "url": "freehire.me/jobs/financial-controller-air-power-quality-airbus-spain-m7nlp4jc"
+  },
+  "8d592bf7f4eb": {
+   "cle": "El Corte Inglés | Técnico/a analista de datos (Supply Chain)",
+   "date": "2027-01-01",
+   "raison": "Supply chain setting near Madrid, but the work is largely clerical, so it scores modestly.",
+   "retenue": false,
+   "score": 46,
+   "url": "elcorteingles.wd3.myworkdayjobs.com/Ext/job/VALDEMORO/Tcnico-a-analista-de-datos_JR145593"
   },
   "8daaff39cad4": {
    "cle": "Bacardi | Supply Planner Europe CoE",
@@ -5652,6 +5750,14 @@
    "score": 40,
    "url": "freehire.me/jobs/junior-supply-chain-consultant-dsv-khiuwxgj"
   },
+  "b9c63e544c49": {
+   "cle": "Santander | Corporate & Investment Banking (SCIB) Graduate Program",
+   "date": "2027-01-01",
+   "raison": "A real graduate route in your locations, but in investment banking, outside your three families.",
+   "retenue": false,
+   "score": 40,
+   "url": "santander.com/en/careers/where-you-want-to-create-an-impact/santander-future-talent/graduate-scib"
+  },
   "b9c91349e620": {
    "cle": "El Corte Inglés | Comprador/a textil hogar",
    "date": "2026-12-24",
@@ -5691,6 +5797,14 @@
    "retenue": true,
    "score": 55,
    "url": "careers.dhl.com/global/en/job/AV-366898/Logistiek-Netwerk-Analist-DHL-eCommerce-Utrecht"
+  },
+  "bf4180b5b5b2": {
+   "cle": "UL Solutions | Sourcing Specialist, Lab Equipment & Services",
+   "date": "2027-01-01",
+   "raison": "In procurement, but the 3-year requirement and operational content make it a weak match.",
+   "retenue": false,
+   "score": 49,
+   "url": "englishjobsinnetherlands.com/job/ul-solutions-sourcing-specialist-lab-equipment-services-arnhem-o11426-nl"
   },
   "bf6485cb0dfa": {
    "cle": "ING | Sourcing & Category Expert Business Applications",
@@ -5796,6 +5910,14 @@
    "score": 55,
    "url": "iamexpat.nl/career/jobs-netherlands/supply-chain-logistics-positions/junior-logistics-coordinator/uYPyvqr4iMDaB1dzjitfcT"
   },
+  "c549da5938e2": {
+   "cle": "PFSCM (Partnership for Supply Chain Management) | Procurement & Supply Chain Specialist",
+   "date": "2027-01-01",
+   "raison": "Relevant field and a real language bonus, but the 3-year experience requirement lowers the score.",
+   "retenue": true,
+   "score": 58,
+   "url": "pfscm.bamboohr.com/careers/306"
+  },
   "c5535ad412a4": {
    "cle": "Coolblue | Projectleider Logistiek & Infrastructuur",
    "date": "2026-12-25",
@@ -5851,6 +5973,22 @@
    "retenue": false,
    "score": 30,
    "url": "fastretailing.wd3.myworkdayjobs.com/en-US/graduates_eu_Uniqlo/job/UNIQLO-Management-Candidate-Graduate-Programme--Netherlands-2027_R00000004183599"
+  },
+  "c992d45178d6": {
+   "cle": "Danone | Graduate Program Danone - Supply Chain",
+   "date": "2027-01-01",
+   "raison": "Rejected for now: no official posting confirms it is still open (only an undated Wizbii copy, and Danone Spain's graduate page links to no application).",
+   "retenue": false,
+   "score": 60,
+   "url": "es.wizbii.com/company/danone/job/graduate-program-danone-supply-chain"
+  },
+  "c9a8e22d40b6": {
+   "cle": "El Corte Inglés | Ingeniero/a de Mejora Continua (Supply Chain)",
+   "date": "2027-01-01",
+   "raison": "Mostly an engineering and facilities role, which is outside your target families.",
+   "retenue": false,
+   "score": 32,
+   "url": "elcorteingles.wd3.myworkdayjobs.com/Ext/job/VALDEMORO/Ingeniero-a-de-Mejora-Continua_JR145594"
   },
   "ca33db5177b5": {
    "cle": "HelloFresh | Supply Chain Planner (f/m/x)",
@@ -6027,6 +6165,14 @@
    "retenue": true,
    "score": 67,
    "url": "freehire.me/jobs/demand-planner-specialist-tmicc-wd502-myworkdayjobs-com-magnum-external-career-site-mvuuovv3"
+  },
+  "d3b262d60b3d": {
+   "cle": "Zero Motorcycles | Global Indirect Procurement Specialist",
+   "date": "2027-01-01",
+   "raison": "Good location and field, but the profile sought is clearly more experienced than yours.",
+   "retenue": false,
+   "score": 45,
+   "url": "englishjobsinnetherlands.com/job/zero-motorcycles-inc-global-indirect-procurement-specialist-amsterdam-r2769064-nl"
   },
   "d3b564ba20b4": {
    "cle": "Coolblue | Junior Supply Planner",
