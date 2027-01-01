@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 1,
+ "rotation": 2,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -470,6 +470,11 @@
    "carrieres": "https://careers.avoltaworld.com/",
    "nom": "Avolta",
    "pourquoi": "Madrid office with supply chain planning and category planning teams."
+  },
+  {
+   "carrieres": "https://www.accenture.com/nl-en/careers",
+   "nom": "Accenture",
+   "pourquoi": "Early-career supply chain and operations consulting roles in Amsterdam."
   }
  ],
  "telegram_messages": {
@@ -1572,6 +1577,56 @@
    "pays": "Netherlands",
    "score": 58,
    "titre": "Procurement & Supply Chain Specialist"
+  },
+  "212": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed FMCG company, Utrecht)",
+   "id": "aba8ba6e7530",
+   "lieu": "Utrecht",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 63,
+   "titre": "Demand Planner"
+  },
+  "213": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed chemical company, Breda)",
+   "id": "19e288d271b4",
+   "lieu": "Breda",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 56,
+   "titre": "Supply and Demand Planner"
+  },
+  "214": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed FMCG food company, Gouda)",
+   "id": "7eefb8576afc",
+   "lieu": "Gouda",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 56,
+   "titre": "Supply and Demand Planner"
+  },
+  "215": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed company, Utrecht / Nieuwegein)",
+   "id": "cb96c92b12f5",
+   "lieu": "Utrecht / Nieuwegein",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 55,
+   "titre": "Operational Buyer"
+  },
+  "216": {
+   "contrat": "cdi",
+   "entreprise": "Michael Page (unnamed industrial company, Sevilla)",
+   "id": "229321dc6da8",
+   "lieu": "Sevilla province",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 55,
+   "titre": "Técnico/a de Compras (Purchasing Specialist)"
   },
   "22": {
    "contrat": "cdi",
@@ -2870,6 +2925,14 @@
    "score": 45,
    "url": "decathlon.talentclue.com/es/node/118478670/4590"
   },
+  "19e288d271b4": {
+   "cle": "Michael Page (unnamed chemical company, Breda) | Supply and Demand Planner",
+   "date": "2027-01-01",
+   "raison": "English-speaking planning role, but the 3 years of planning experience asked make it a stretch.",
+   "retenue": true,
+   "score": 56,
+   "url": "michaelpage.nl/job-detail/supply-and-demand-planner/ref/jn-082026-7090712"
+  },
   "1a3f332b414e": {
    "cle": "Pernod Ricard | Junior Supply Chain",
    "date": "2026-12-22",
@@ -3030,6 +3093,14 @@
    "score": 52,
    "url": "freehire.me/jobs/supply-chain-planner-nutreco-x4ixb4kb"
   },
+  "229321dc6da8": {
+   "cle": "Michael Page (unnamed industrial company, Sevilla) | Técnico/a de Compras (Purchasing Specialist)",
+   "date": "2027-01-01",
+   "raison": "Eligible purchasing role, but SAP MM and the Sevilla location limit its appeal.",
+   "retenue": true,
+   "score": 55,
+   "url": "michaelpage.es/job-detail/tecnicoa-de-compras/ref/jn-122026-7163670"
+  },
   "22c0781d5c5d": {
    "cle": "Santander | Analyst Business Development & Strategy - SCIB",
    "date": "2026-12-22",
@@ -3126,6 +3197,14 @@
    "score": 87,
    "url": "freehire.me/jobs/tecnico-a-de-aprovisionamiento-gran-consumo-supply-chain-elcorteingles-bx6gghxw"
   },
+  "26f312f4fded": {
+   "cle": "Michael Page (unnamed manufacturer, Helmond / Deurne) | Supply Chain Coordinator",
+   "date": "2027-01-01",
+   "raison": "Partly supply chain, but technical order coordination in Dutch is a weak match.",
+   "retenue": false,
+   "score": 40,
+   "url": "michaelpage.nl/job-detail/supply-chain-coordinator/ref/jn-122026-7171082"
+  },
   "2764d3a283af": {
    "cle": "Q8 | Young Graduate Program",
    "date": "2026-12-28",
@@ -3205,6 +3284,14 @@
    "retenue": false,
    "score": 48,
    "url": "careers-ihq.jdepeets.com/job-posting-detail"
+  },
+  "2e411498f301": {
+   "cle": "Michael Page (unnamed maritime company, Rotterdam) | Planner en Administratief medewerker",
+   "date": "2027-01-01",
+   "raison": "Administrative planning job, outside your target role families.",
+   "retenue": false,
+   "score": 28,
+   "url": "michaelpage.nl/job-detail/planner-en-administratief-medewerker/ref/jn-122026-7171297"
   },
   "2e90b26b17f9": {
    "cle": "Santander | Customer Strategy Analyst - Santander Insurance",
@@ -3806,6 +3893,14 @@
    "score": 30,
    "url": "onstreamgroup.com/vacancy/junior-group-financial-controller"
   },
+  "4f6ae5c74856": {
+   "cle": "Michael Page (unnamed consumer goods company, Tardienta) | Técnico/a de Compras (Purchasing Specialist)",
+   "date": "2027-01-01",
+   "raison": "Reasonable purchasing role, but the location is far from Madrid.",
+   "retenue": false,
+   "score": 52,
+   "url": "michaelpage.es/job-detail/tecnico-de-compras-en-tardienta-huesca/ref/jn-122026-7157720"
+  },
   "4fa70ec4f7d7": {
    "cle": "Siemens | Financial Project Manager - Railway Execution Projects",
    "date": "2026-12-23",
@@ -3837,6 +3932,14 @@
    "retenue": false,
    "score": 30,
    "url": "iamexpat.nl/career/jobs-netherlands/finance-accounting-positions/merchandise-financial-planning-specialist-temporary/dA8qXnrkx89hZ6BAdFgYtC"
+  },
+  "510562a58d56": {
+   "cle": "bol | Buyer Laptops",
+   "date": "2027-01-01",
+   "raison": "Rejected: the posting asks for 4 to 10 years of experience.",
+   "retenue": false,
+   "score": 30,
+   "url": "careers.bol.com/en/jobs/buyer-laptops/9003612002"
   },
   "518c1adbb1c2": {
    "cle": "Onstream Group | Junior Procurement Officer",
@@ -4029,6 +4132,14 @@
    "retenue": true,
    "score": 63,
    "url": "jobs.smartrecruiters.com/Lely1/744000166608204-supply-chain-planner"
+  },
+  "5c38697660a0": {
+   "cle": "FrieslandCampina | Controlling Commercial Analyst CDNL",
+   "date": "2027-01-01",
+   "raison": "Rejected: requires a minimum of 7 years of experience in controlling.",
+   "retenue": false,
+   "score": 25,
+   "url": "magnet.me/en/opportunity/1138339/controlling-commercial-analyst-cdnl--all-genders-"
   },
   "5c5234de3d43": {
    "cle": "Michael Page (unnamed digital group) | Junior/Medior FP&A Analyst (Digital)",
@@ -4686,6 +4797,14 @@
    "score": 34,
    "url": "freehire.me/jobs/junior-fp-a-french-c2-speaker-client-final-madrid-tenth-revolution-group-fkqftdpo"
   },
+  "7eefb8576afc": {
+   "cle": "Michael Page (unnamed FMCG food company, Gouda) | Supply and Demand Planner",
+   "date": "2027-01-01",
+   "raison": "Strong role content, but Dutch is clearly the working requirement.",
+   "retenue": true,
+   "score": 56,
+   "url": "michaelpage.nl/job-detail/supply-and-demand-planner/ref/jn-112026-7142230"
+  },
   "7f49774b9051": {
    "cle": "Picnic | Buyer",
    "date": "2026-12-23",
@@ -5014,6 +5133,14 @@
    "score": 25,
    "url": "coolblue.nl/vacatures/transport-planner"
   },
+  "8eeadbec0ee9": {
+   "cle": "Michael Page (unnamed company, Hoorn) | Supply Chain Planner (temporary)",
+   "date": "2027-01-01",
+   "raison": "Low priority: 3 years and Dutch asked for a temporary role outside your priority cities.",
+   "retenue": false,
+   "score": 45,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-112026-7150133"
+  },
   "8fa0a9f2974b": {
    "cle": "Amazon | Shift Manager - Fixed Term Contract, CO Nexus Speed",
    "date": "2026-12-24",
@@ -5326,6 +5453,14 @@
    "score": 20,
    "url": "asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Veldhoven-Netherlands/Financial-controller---inventory_J-00357344"
   },
+  "9cf4ec55d18a": {
+   "cle": "Michael Page (unnamed technical manufacturer, Utrecht) | Tactisch Inkoper (Tactical Buyer)",
+   "date": "2027-01-01",
+   "raison": "Relevant procurement role, but Dutch plus 2-3 years of experience make it a stretch.",
+   "retenue": false,
+   "score": 54,
+   "url": "michaelpage.nl/job-detail/tactisch-inkoper/ref/jn-122026-7170498"
+  },
   "9d7fdb5482b5": {
    "cle": "ING | Sourcing and Category Manager Professional Services",
    "date": "2026-12-23",
@@ -5598,6 +5733,14 @@
    "score": 72,
    "url": "careers.adeccogroup.com/en/job/madrid/analyst-group-insights-and-strategy/37746/102844694992"
   },
+  "aba8ba6e7530": {
+   "cle": "Michael Page (unnamed FMCG company, Utrecht) | Demand Planner",
+   "date": "2027-01-01",
+   "raison": "Very good role fit, but the Dutch requirement and the 2 years asked bring it down to 63.",
+   "retenue": true,
+   "score": 63,
+   "url": "michaelpage.nl/job-detail/demand-planner/ref/jn-122026-7159704"
+  },
   "abaf6c9f4727": {
    "cle": "Van Caem Klerks Group | Pricing & Procurement Analyst",
    "date": "2026-12-24",
@@ -5750,6 +5893,14 @@
    "score": 40,
    "url": "freehire.me/jobs/junior-supply-chain-consultant-dsv-khiuwxgj"
   },
+  "b8ad95707552": {
+   "cle": "Michael Page (unnamed company, Maassluis, ref. 7141502) | Supply Chain Planner",
+   "date": "2027-01-01",
+   "raison": "Near Rotterdam, but the 3 years and Dutch requirement make it a long shot.",
+   "retenue": false,
+   "score": 48,
+   "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-112026-7141502"
+  },
   "b9c63e544c49": {
    "cle": "Santander | Corporate & Investment Banking (SCIB) Graduate Program",
    "date": "2027-01-01",
@@ -5789,6 +5940,14 @@
    "retenue": false,
    "score": 45,
    "url": "freehire.me/jobs/junior-business-analyst-gcbe-advanced-solutions-26mysnxe"
+  },
+  "bce5f66e1b62": {
+   "cle": "FrieslandCampina | Supply Planner",
+   "date": "2027-01-01",
+   "raison": "Rejected for now: the posting gives no location, so it cannot be confirmed as a Spain or Netherlands job, and it asks for 2-5 years in supply planning.",
+   "retenue": false,
+   "score": 45,
+   "url": "freehire.me/jobs/supply-planner-mycareers-frieslandcampina-com-nx7cm3mv"
   },
   "bf114fcb5138": {
    "cle": "DHL Supply Chain | Logistiek Netwerk Analist (DHL eCommerce)",
@@ -6014,6 +6173,14 @@
    "score": 25,
    "url": "spainjobs.io/companies/pepsico-spain/revenue-growth-management-senior-analyst-sodastream-south-europe-cluster-hf--898983bb6a"
   },
+  "cb96c92b12f5": {
+   "cle": "Michael Page (unnamed company, Utrecht / Nieuwegein) | Operational Buyer",
+   "date": "2027-01-01",
+   "raison": "Accessible purchasing role, held back by the Dutch requirement and the 2 years asked.",
+   "retenue": true,
+   "score": 55,
+   "url": "michaelpage.nl/job-detail/operational-buyer/ref/jn-122026-7171492"
+  },
   "cc1982d8b0a0": {
    "cle": "Amazon | Process Analyst, EU Central Operations Analytics",
    "date": "2026-12-22",
@@ -6045,6 +6212,14 @@
    "retenue": false,
    "score": 30,
    "url": "jobs.picnic.app/en/vacancies/JMNLLJJ8/analytics/strategy-analyst-commercial-midlevel/amsterdam/north-holland/netherlands"
+  },
+  "ccec89f4499b": {
+   "cle": "Michael Page (unnamed maritime logistics company, Rotterdam) | Operations Planner (crew changes)",
+   "date": "2027-01-01",
+   "raison": "Operational crew travel coordination rather than a supply chain planning role.",
+   "retenue": false,
+   "score": 32,
+   "url": "michaelpage.nl/job-detail/operations-planner/ref/jn-122026-7161366"
   },
   "cd0624f8e447": {
    "cle": "Alcoa | Customer Supply Chain Analyst",
@@ -6422,6 +6597,14 @@
    "score": 38,
    "url": "ag.wd3.myworkdayjobs.com/Airbus/job/Getafe/Supply-Chain-and-Quality-Management_JR10443462-1"
   },
+  "e4de86c79313": {
+   "cle": "Michael Page (unnamed food company, Ciudad Real) | Técnico/a de Compras y Aprovisionamiento",
+   "date": "2027-01-01",
+   "raison": "Rejected: requires at least 5 years of purchasing experience in an industrial food environment.",
+   "retenue": false,
+   "score": 20,
+   "url": "michaelpage.es/job-detail/tecnicoa-de-aprovisionamiento-y-compras-ciudad-real/ref/jn-112026-7153272"
+  },
   "e5f3d1846f1a": {
    "cle": "Telefónica | Desarrollo Corporativo M&A",
    "date": "2026-12-26",
@@ -6517,6 +6700,14 @@
    "retenue": false,
    "score": 46,
    "url": "freehire.me/jobs/textile-buyer-el-corte-ingles-uhgyfwez"
+  },
+  "e9eef1c95ff8": {
+   "cle": "Michael Page (unnamed e-commerce company, Amsterdam) | Category Buyer Household",
+   "date": "2027-01-01",
+   "raison": "Amsterdam buying role, but mostly commercial category management that expects buying experience.",
+   "retenue": false,
+   "score": 45,
+   "url": "michaelpage.nl/job-detail/category-buyer-household/ref/jn-102026-7119361"
   },
   "ea128b4ed66d": {
    "cle": "Picnic | Supply Chain Operator",

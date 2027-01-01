@@ -1,0 +1,33 @@
+{
+ "titre": "Supply and Demand Planner",
+ "entreprise": "Michael Page (unnamed chemical company, Breda)",
+ "lieu": "Breda",
+ "pays": "Netherlands",
+ "url": "https://www.michaelpage.nl/job-detail/supply-and-demand-planner/ref/jn-082026-7090712",
+ "source": "web:michaelpage.nl",
+ "contrat": "cdi",
+ "score": 56,
+ "niveau": 1,
+ "eligible": true,
+ "resume": "Supply and demand planning role with a European supply chain scope. The employer is not named. The page still shows an active apply button.",
+ "raisons": [
+  "Core supply chain planning role",
+  "Asks for fluent English and states no Dutch requirement",
+  "Permanent, about €45,000-60,000 per year"
+ ],
+ "alertes": [
+  "Asks for 3 years as a supply and demand planner plus European supply chain experience",
+  "Listing is inconsistent (salary ranges differ, and it mentions both chemical and retail industries)",
+  "Breda, not one of your priority cities"
+ ],
+ "verdict": "English-speaking planning role, but the 3 years of planning experience asked make it a stretch.",
+ "duree": "permanent",
+ "langue": "nl",
+ "candidature": {
+  "url": null
+ },
+ "id": "19e288d271b4",
+ "retenue": true,
+ "telegram": "✅ envoyé",
+ "issue": 212
+}
