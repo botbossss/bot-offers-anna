@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 3,
+ "rotation": 1,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -490,6 +490,26 @@
    "carrieres": "https://jobs.hp.com/",
    "nom": "HP",
    "pourquoi": "Operations graduate roles in Sant Cugat (Barcelona)."
+  },
+  {
+   "carrieres": "https://inverto.com/en/careers/search-jobs/",
+   "nom": "Inverto (BCG)",
+   "pourquoi": "Procurement and supply chain consultancy with a Madrid office that hires juniors at Associate Consultant level."
+  },
+  {
+   "carrieres": "https://www.slimstock.com/about-us/careers/",
+   "nom": "Slimstock",
+   "pourquoi": "Dutch inventory and supply chain planning company running a Young Professional programme for graduates."
+  },
+  {
+   "carrieres": "https://careers.cargill.com/",
+   "nom": "Cargill",
+   "pourquoi": "Runs manufacturing and supply chain trainee programmes, with sites in Rotterdam and Schiphol."
+  },
+  {
+   "carrieres": "https://job-boards.greenhouse.io/toogoodtogo",
+   "nom": "Too Good To Go",
+   "pourquoi": "Scale-up with supply and commercial planning roles in Madrid and Amsterdam."
   }
  ],
  "telegram_messages": {
@@ -1673,6 +1693,26 @@
    "score": 66,
    "titre": "Gestor/a de Logística Terrestre de Lubricantes, Asfaltos y Especialidades"
   },
+  "221": {
+   "contrat": "cdi",
+   "entreprise": "Inverto, a BCG company",
+   "id": "86a610a640a8",
+   "lieu": "Madrid",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 85,
+   "titre": "(Associate) Consultant in Procurement / Supply Chain Management"
+  },
+  "222": {
+   "contrat": "cdi",
+   "entreprise": "Maersk",
+   "id": "8d54da3dad4e",
+   "lieu": "Valencia",
+   "niveau": 1,
+   "pays": "Spain",
+   "score": 58,
+   "titre": "Transport Network Planner"
+  },
   "23": {
    "contrat": "cdi",
    "entreprise": "Michael Page (unnamed company, Utrecht)",
@@ -2504,6 +2544,14 @@
    "score": 56,
    "url": "jobs.smartrecruiters.com/AveryDennison/744000169222189-supply-chain-planner"
   },
+  "027c06a29bcb": {
+   "cle": "Michael Page (unnamed company, Utrecht) | Operations Coordinator",
+   "date": "2027-01-02",
+   "raison": "Weak: requires good Dutch and at least 2 years of operational supply chain experience.",
+   "retenue": false,
+   "score": 35,
+   "url": "michaelpage.nl/job-detail/operations-coordinator/ref/jn-122026-7170483"
+  },
   "02b639741f89": {
    "cle": "Siemens | Finance & Commercial Traineeship Smart Infrastructure",
    "date": "2026-12-30",
@@ -2527,6 +2575,14 @@
    "retenue": false,
    "score": 45,
    "url": "freehire.me/jobs/junior-transportplanner-schiphol-bos-logistics-22be44qp"
+  },
+  "03c6ab27aaf5": {
+   "cle": "Michael Page (unnamed technical services company) | Procurement Specialist",
+   "date": "2027-01-02",
+   "raison": "Right field and city, but probably too experienced and Dutch-speaking; only a long shot.",
+   "retenue": false,
+   "score": 45,
+   "url": "michaelpage.nl/job-detail/procurement-specialist/ref/jn-122026-7171562"
   },
   "03e862c3b591": {
    "cle": "Nestlé | Supply Chain Analytics Specialist, Purina EUR",
@@ -2735,6 +2791,14 @@
    "retenue": true,
    "score": 70,
    "url": "es.linkedin.com/jobs/view/fp-a-analyst-iberia-latam-at-kiko-milano-4491304936"
+  },
+  "0d3b81c3e586": {
+   "cle": "Amazon | Area Manager",
+   "date": "2027-01-02",
+   "raison": "Accessible, but it is warehouse operations management, which is outside your target families.",
+   "retenue": false,
+   "score": 40,
+   "url": "amazon.jobs/en/jobs/10566638/area-manager"
   },
   "0e0f7cd313ff": {
    "cle": "Pernod Ricard | JUNIOR PROCUREMENT",
@@ -3112,6 +3176,14 @@
    "score": 22,
    "url": "jobdetails.nestle.com/job/AMSTELVEEN-Customs-Coordinator/1457529833"
   },
+  "1f9ee1db7f5d": {
+   "cle": "Santander | Organization Design & Process Specialist",
+   "date": "2027-01-02",
+   "raison": "Low score: this is an HR organisation and Workday role, outside supply chain, strategy and FP&A.",
+   "retenue": false,
+   "score": 28,
+   "url": "freehire.me/jobs/organization-design-process-specialist-santander-ed7owuws"
+  },
   "20272e22aac6": {
    "cle": "Frit Ravich | Demand Planner",
    "date": "2026-12-27",
@@ -3119,6 +3191,14 @@
    "retenue": true,
    "score": 56,
    "url": "freehire.me/jobs/demand-planner-frit-ravich-fctyxott"
+  },
+  "203727e911ca": {
+   "cle": "Inditex (Zara) | Técnico/a de Tejidos Zara Basic Mujer (Fabric Technician)",
+   "date": "2027-01-02",
+   "raison": "Open, but it asks for 3 years in textiles, design or purchasing, which she does not have.",
+   "retenue": false,
+   "score": 32,
+   "url": "zara.recruitee.com/o/tecnicoa-de-tejidos-zara-basic-mujer"
   },
   "20e522303b6d": {
    "cle": "Arc'teryx | DTC Merchandise Planner, Supply Chain EMEA",
@@ -3711,6 +3791,14 @@
    "retenue": true,
    "score": 78,
    "url": "freehire.me/jobs/junior-supply-planner-tecnico-a-de-aprovisionamiento-rubix-atmlr57h"
+  },
+  "3eb52bc45540": {
+   "cle": "El Corte Inglés | Asociado Gestión Patrimonial Real Estate",
+   "date": "2027-01-02",
+   "raison": "Low score: it is a real estate asset management role that expects sector experience, only loosely linked to FP&A.",
+   "retenue": false,
+   "score": 28,
+   "url": "freehire.me/jobs/asociado-gestion-patrimonial-real-estate-el-corte-ingles-i5hgbxqs"
   },
   "3fd431db970c": {
    "cle": "Repsol | Gestor/a de Logística Terrestre de Lubricantes, Asfaltos y Especialidades",
@@ -4856,6 +4944,14 @@
    "score": 60,
    "url": "freehire.me/jobs/supply-chain-planner-the-wellgear-group-5rmjr3y6"
   },
+  "7bba618c0197": {
+   "cle": "Michael Page (unnamed non-profit, Rotterdam) | Junior Controller (non-profit organisation)",
+   "date": "2027-01-02",
+   "raison": "Rejected: accounting closing role requiring several years of experience.",
+   "retenue": false,
+   "score": 28,
+   "url": "michaelpage.nl/job-detail/junior-controller/ref/jn-122026-7164494"
+  },
   "7c125deaf904": {
    "cle": "Puig | Data Analytics Demand Planning Graduate",
    "date": "2026-12-22",
@@ -5096,6 +5192,14 @@
    "score": 48,
    "url": "careers.innocentdrinks.co.uk/en-gb/job/75871516"
   },
+  "86a610a640a8": {
+   "cle": "Inverto, a BCG company | (Associate) Consultant in Procurement / Supply Chain Management",
+   "date": "2027-01-02",
+   "raison": "Excellent fit: junior procurement and supply chain consulting in Madrid, recently posted; apply.",
+   "retenue": true,
+   "score": 85,
+   "url": "jobteaser.com/en/job-offers/53b6f556-dd47-4355-933c-fed8b201f666-inverto-a-bcg-company-associate-consultant-in-procurement-supply-chain-management-in-madrid"
+  },
   "86a7ae8f6f45": {
    "cle": "CoreDux Netherlands | Traineeship Supply Chain Management",
    "date": "2026-12-26",
@@ -5151,6 +5255,14 @@
    "retenue": true,
    "score": 62,
    "url": "bebee.com/nl/jobs/ma-analyst-growth-valuation-asml-veldhoven--jooble--8543806972417094845"
+  },
+  "8aa15c6e543e": {
+   "cle": "Amazon | Area Manager, Operations",
+   "date": "2027-01-02",
+   "raison": "Warehouse operations role in a lower-priority city, so a weak match.",
+   "retenue": false,
+   "score": 35,
+   "url": "amazon.jobs/en/jobs/10597540/area-manager-operations"
   },
   "8b46c4901227": {
    "cle": "Repsol | Performance & Risk Control Analyst",
@@ -5215,6 +5327,14 @@
    "retenue": false,
    "score": 48,
    "url": "freehire.me/jobs/financial-controller-air-power-quality-airbus-spain-m7nlp4jc"
+  },
+  "8d54da3dad4e": {
+   "cle": "Maersk | Transport Network Planner",
+   "date": "2027-01-02",
+   "raison": "Good supply chain content in a secondary city, but check on the Maersk page that it is still open and how much experience it asks for.",
+   "retenue": true,
+   "score": 58,
+   "url": "maersk.wd3.myworkdayjobs.com/en-US/Maersk_Careers/job/Spain-Valencia-46015/Transport-Network-Planner_R197753"
   },
   "8d592bf7f4eb": {
    "cle": "El Corte Inglés | Técnico/a analista de datos (Supply Chain)",
@@ -5639,6 +5759,14 @@
    "retenue": false,
    "score": 40,
    "url": "freudenberg.wd3.myworkdayjobs.com/freudenberg-group/job/Arnhem/Production-Junior-Supply-Chain-Manager--f-m-d----Full-time-or-Part-time_R_00110073"
+  },
+  "a069efb7d0b2": {
+   "cle": "Coolblue | Junior Control Room Specialist",
+   "date": "2027-01-02",
+   "raison": "Warehouse operations control rather than planning, below her degree level.",
+   "retenue": false,
+   "score": 30,
+   "url": "coolblue.nl/vacatures/junior-control-room-specialist"
   },
   "a12a3421b4c9": {
    "cle": "AB InBev | Supply Chain Management Traineeship Graduate Programme (SMT) - Spain, Canary Islands",
@@ -6072,6 +6200,14 @@
    "score": 45,
    "url": "freehire.me/jobs/junior-business-analyst-gcbe-advanced-solutions-26mysnxe"
   },
+  "bca3183470fc": {
+   "cle": "Santander | M&A Analyst (Telecom, Digital Infra & Media) - SCIB",
+   "date": "2027-01-02",
+   "raison": "Low score: it is a deal-execution role that needs about 2+ years of M&A or banking experience, which an FP&A background does not cover.",
+   "retenue": false,
+   "score": 35,
+   "url": "freehire.me/jobs/m-a-analyst-telecom-digital-infra-media-scib-santander-f4s7lray"
+  },
   "bce5f66e1b62": {
    "cle": "FrieslandCampina | Supply Planner",
    "date": "2027-01-01",
@@ -6231,6 +6367,14 @@
    "retenue": true,
    "score": 72,
    "url": "jobs.bunge.com/job/Rotterdam-Supply-Chain-&-Logistics-Analyst-Liquid-Bulks-ZH-3011-GA/1464696233"
+  },
+  "c59c9581fab1": {
+   "cle": "Booking.com | Junior Customer Strategy Manager, FinTech",
+   "date": "2027-01-02",
+   "raison": "Rejected: requires 4-6 years of experience and was listed as closed on 27/11/2026.",
+   "retenue": false,
+   "score": 20,
+   "url": "freehire.me/jobs/junior-customer-strategy-manager-fintech-booking-com-ldvvxiyn"
   },
   "c697ac3fb58b": {
    "cle": "Michael Page (unnamed medical device company) | FP&A Operations / Supply Chain",
@@ -6623,6 +6767,14 @@
    "retenue": true,
    "score": 69,
    "url": "freehire.me/jobs/supply-chain-operations-analyst-randstad-espana-mnixqixx"
+  },
+  "de37e9ac77ae": {
+   "cle": "Michael Page (unnamed technical manufacturer) | Junior Controller (Financial & Business)",
+   "date": "2027-01-02",
+   "raison": "Right seniority, but it requires good Dutch and is partly pure accounting.",
+   "retenue": false,
+   "score": 43,
+   "url": "michaelpage.nl/job-detail/junior-controller-financial-business/ref/jn-122026-7167182"
   },
   "df11ed7ebad4": {
    "cle": "Repsol | LNG Operations Specialist",
@@ -7064,6 +7216,14 @@
    "score": 55,
    "url": "michaelpage.nl/job-detail/supply-chain-planner/ref/jn-102026-7123507"
   },
+  "f53f7929d34c": {
+   "cle": "Cargill | Manufacturing & Supply Chain Trainee",
+   "date": "2027-01-02",
+   "raison": "Rejected: based in Antwerp (Belgium) and marked closed since 18 December 2026.",
+   "retenue": false,
+   "score": 20,
+   "url": "freehire.me/jobs/manufacturing-supply-chain-trainee-cargill-kknofecb"
+  },
   "f567ff7f2504": {
    "cle": "Brooks Running | Integrated Planning Reporting & Automation Analyst EMEA",
    "date": "2026-12-23",
@@ -7079,6 +7239,14 @@
    "retenue": false,
    "score": 50,
    "url": "freehire.me/jobs/junior-business-controller-bs-group-rphkf5tp"
+  },
+  "f5ebfdcd1a8b": {
+   "cle": "Michael Page (unnamed company, Madrid) | Commercial Finance (FP&A)",
+   "date": "2027-01-02",
+   "raison": "Rejected: at least 5 years of FP&A or business controlling experience required.",
+   "retenue": false,
+   "score": 20,
+   "url": "michaelpage.es/job-detail/commercial-finance-fpa/ref/jn-042026-7003520"
   },
   "f64d861fecbd": {
    "cle": "Airbus | Strategic Buyer Composite Belly Fairing",
