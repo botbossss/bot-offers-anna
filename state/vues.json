@@ -4,7 +4,7 @@
  "reactions": {
   "146": "like"
  },
- "rotation": 2,
+ "rotation": 3,
  "suggestions_entreprises": [
   {
    "carrieres": "https://careers.vanoord.com/vacancies",
@@ -475,6 +475,21 @@
    "carrieres": "https://www.accenture.com/nl-en/careers",
    "nom": "Accenture",
    "pourquoi": "Early-career supply chain and operations consulting roles in Amsterdam."
+  },
+  {
+   "carrieres": "https://www.jobs.abbott/",
+   "nom": "Abbott",
+   "pourquoi": "Rotational early-career programmes in the Netherlands."
+  },
+  {
+   "carrieres": "https://careers.marsh.com/global/en",
+   "nom": "Oliver Wyman",
+   "pourquoi": "Entry-level consulting intakes in Madrid and Amsterdam."
+  },
+  {
+   "carrieres": "https://jobs.hp.com/",
+   "nom": "HP",
+   "pourquoi": "Operations graduate roles in Sant Cugat (Barcelona)."
   }
  ],
  "telegram_messages": {
@@ -1628,6 +1643,26 @@
    "score": 55,
    "titre": "Técnico/a de Compras (Purchasing Specialist)"
   },
+  "218": {
+   "contrat": "cdi",
+   "entreprise": "Kraft Heinz",
+   "id": "93be79fa5153",
+   "lieu": "Amsterdam",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 80,
+   "titre": "Demand Planner Eastern Europe"
+  },
+  "219": {
+   "contrat": "graduate",
+   "entreprise": "Michael Page (unnamed logistics company)",
+   "id": "44126e314c30",
+   "lieu": "Rotterdam region",
+   "niveau": 1,
+   "pays": "Netherlands",
+   "score": 58,
+   "titre": "HBO Starter | Management Traineeship"
+  },
   "22": {
    "contrat": "cdi",
    "entreprise": "Repsol",
@@ -2445,6 +2480,14 @@
    "score": 22,
    "url": "freehire.me/jobs/business-analyst-strategy-kyp-holding-b-v-eg66g6if"
   },
+  "01c609a2f776": {
+   "cle": "Airbus | Buyer for Aerostructure Procurement",
+   "date": "2027-01-02",
+   "raison": "A real Madrid-area procurement role, but it expects buying experience and its open status is uncertain, so it is worth a quick check before applying.",
+   "retenue": false,
+   "score": 52,
+   "url": "freehire.me/jobs/buyer-for-aerostructure-procurement-airbus-spain-ny2uadqy"
+  },
   "01cfca0e010c": {
    "cle": "Airbus | SCQM - Supply Chain and Quality Manager, Aerostructures Doors",
    "date": "2026-12-25",
@@ -2541,6 +2584,14 @@
    "score": 25,
    "url": "job-boards.eu.greenhouse.io/feverup/jobs/5082913101"
   },
+  "05c09aa22440": {
+   "cle": "Fetim Group | Supply Demand Planner",
+   "date": "2027-01-02",
+   "raison": "Rejected: part-time role (24–32 hours per week).",
+   "retenue": false,
+   "score": 40,
+   "url": "freehire.me/jobs/supply-demand-planner-fetim-group-dvsmpgjc"
+  },
   "070be0e7535d": {
    "cle": "ASML | Integral Product Planner (IPP)",
    "date": "2026-12-22",
@@ -2612,6 +2663,14 @@
    "retenue": true,
    "score": 74,
    "url": "jobijoba.es/oferta-empleo/69/87d66b8ae2ad6c86bc19e552894b339c"
+  },
+  "0969aea2c038": {
+   "cle": "Just Good People (secondment agency) | Supply Chain Planner",
+   "date": "2027-01-02",
+   "raison": "Requires fluent Dutch, above your intermediate level.",
+   "retenue": false,
+   "score": 35,
+   "url": "freehire.me/jobs/supply-chain-planner-just-good-people-53hxmyqh"
   },
   "0a56fbb58085": {
    "cle": "Astek (for an automotive multinational) | Junior Supply Chain",
@@ -2764,6 +2823,14 @@
    "retenue": true,
    "score": 76,
    "url": "job-boards.eu.greenhouse.io/feverup/jobs/4929496101"
+  },
+  "122d4dc4d965": {
+   "cle": "Thales | S&OP Digital and Data Analyst",
+   "date": "2027-01-02",
+   "raison": "Rejected: 5+ years of experience required.",
+   "retenue": false,
+   "score": 25,
+   "url": "freehire.me/jobs/s-op-digital-and-data-analyst-thales-34qg6g2n"
   },
   "126491c3b200": {
    "cle": "Colgate-Palmolive | Demand Planner Netherlands",
@@ -3277,6 +3344,14 @@
    "score": 25,
    "url": "freehire.me/jobs/supply-chain-analyst-the-adecco-group-iji32jtg"
   },
+  "2c28f924bbe6": {
+   "cle": "Royal IHC | Integrated Planning Analyst",
+   "date": "2027-01-02",
+   "raison": "Adjacent planning role that expects project planning experience and good Dutch.",
+   "retenue": false,
+   "score": 40,
+   "url": "royalihc.wd103.myworkdayjobs.com/External_Career/job/Kinderdijk/Integrated-Planning-Analyst_R0007737"
+  },
   "2c600c5c28d1": {
    "cle": "JDE Peet's | Business Controller Commercie Nederland",
    "date": "2026-12-23",
@@ -3669,6 +3744,14 @@
    "score": 40,
    "url": "carreras.kpmg.es/job/Madrid-Graduate-Program-FS-Strategy-Septiembre-2027-28046/1468190033"
   },
+  "40cc8b9cf367": {
+   "cle": "Bunge | Analyst Supply Chain",
+   "date": "2027-01-02",
+   "raison": "Madrid supply chain role, but the 3–5 years required and the administrative content make it a long shot.",
+   "retenue": false,
+   "score": 40,
+   "url": "jobs.bunge.com/job/Analyst-Supply-Chain/1465084933"
+  },
   "42979ce14654": {
    "cle": "EPSA Procurement NL | Junior Procurement Consultant",
    "date": "2026-12-24",
@@ -3693,6 +3776,14 @@
    "score": 60,
    "url": "freehire.me/jobs/supply-chain-engineer-specialist-fixed-term-contract-royal-philips-euleq2uf"
   },
+  "4340d7016f49": {
+   "cle": "Base Select (recruiter) | Supply Chain Planner",
+   "date": "2027-01-02",
+   "raison": "Right role and area, but your planning experience is below what it asks unless they negotiate.",
+   "retenue": false,
+   "score": 52,
+   "url": "freehire.me/jobs/supply-chain-planner-base-select-c6g3dtac"
+  },
   "43a9dd5e58db": {
    "cle": "bol | Buyer Major Domestic Appliances Household",
    "date": "2026-12-26",
@@ -3700,6 +3791,14 @@
    "retenue": false,
    "score": 35,
    "url": "banen.bol.com/vacature/8867674002"
+  },
+  "44126e314c30": {
+   "cle": "Michael Page (unnamed logistics company) | HBO Starter | Management Traineeship",
+   "date": "2027-01-02",
+   "raison": "Accessible Rotterdam starter role, but generalist and it expects good Dutch.",
+   "retenue": true,
+   "score": 58,
+   "url": "michaelpage.nl/job-detail/hbo-starter-management-traineeship/ref/jn-122026-7171275"
   },
   "441f4a56bfff": {
    "cle": "eqom | Demand Planner",
@@ -4228,6 +4327,14 @@
    "retenue": true,
    "score": 71,
    "url": "michaelpage.nl/job-detail/traineeship-supply-chain/ref/jn-122026-7156524"
+  },
+  "6103eaf46120": {
+   "cle": "Port of Rotterdam | Adviseur Projectbeheersing (Project Control Advisor)",
+   "date": "2027-01-02",
+   "raison": "Rejected: requires 3-5 years of civil/infrastructure project control experience and excellent Dutch.",
+   "retenue": false,
+   "score": 15,
+   "url": "werkenbij.portofrotterdam.com/job/Rotterdam-Adviseur-Projectbeheersing-ZH-3072-AP/1381235857"
   },
   "62306f6650de": {
    "cle": "Segway Navimow | Junior Supply Chain Planner",
@@ -5229,6 +5336,14 @@
    "score": 56,
    "url": "freehire.me/jobs/ecommerce-analyst-demand-planner-revelyst-jr4eeulg"
   },
+  "93709c96d3c9": {
+   "cle": "Uriach | Procurement Sourcing Analyst",
+   "date": "2027-01-02",
+   "raison": "Rejected: at least 4 years of procurement experience required.",
+   "retenue": false,
+   "score": 30,
+   "url": "freehire.me/jobs/procurement-sourcing-analyst-uriach-7q55dcv4"
+  },
   "93a450b750a9": {
    "cle": "ASML | Sourcing and supply chain graduate acceleration program",
    "date": "2026-12-22",
@@ -5236,6 +5351,14 @@
    "retenue": false,
    "score": 70,
    "url": "builtin.com/job/sourcing-and-supply-chain-graduate-acceleration-program/11275726"
+  },
+  "93be79fa5153": {
+   "cle": "Kraft Heinz | Demand Planner Eastern Europe",
+   "date": "2027-01-02",
+   "raison": "Strong fit in the top role family and city, held back only by unstated seniority and contract.",
+   "retenue": true,
+   "score": 80,
+   "url": "freehire.me/jobs/demand-planner-eastern-europe-heinz-bvqqj7zp"
   },
   "948e81b68b81": {
    "cle": "Alstom | Material Planner",
@@ -5340,6 +5463,14 @@
    "retenue": false,
    "score": 45,
    "url": "jdepeets.com/careers/global-management-trainee-program"
+  },
+  "98d509f45fa4": {
+   "cle": "Abbott | Operations Professional Development Program (OPDP) Netherlands",
+   "date": "2027-01-02",
+   "raison": "Rejected: requires fluent Dutch and a technical or scientific degree.",
+   "retenue": false,
+   "score": 30,
+   "url": "freehire.me/jobs/operations-professional-development-program-opdp-netherlands-abbott-tjo5jomx"
   },
   "998aed85b1d9": {
    "cle": "LG Electronics Benelux | Demand Planner",
@@ -6029,6 +6160,14 @@
    "score": 30,
    "url": "amazon.jobs/en/jobs/10628246/area-manager-amzl-area-manager-amzl"
   },
+  "c328c4e00003": {
+   "cle": "Pluripharm | Supply Planner",
+   "date": "2027-01-02",
+   "raison": "Rejected: asks for extensive planning-system experience and experience leading improvement projects.",
+   "retenue": false,
+   "score": 28,
+   "url": "freehire.me/jobs/supply-planner-pluripharm-yilapni7"
+  },
   "c3513b40358e": {
    "cle": "Recruitment Team (unnamed metal supplier) | Junior Inkoper Metaal (Junior Buyer, metals)",
    "date": "2026-12-26",
@@ -6228,6 +6367,14 @@
    "retenue": false,
    "score": 40,
    "url": "alcoa.wd5.myworkdayjobs.com/Careers/job/Spain-Madrid/Customer-Supply-Chain-Analyst_Req-40393-1"
+  },
+  "cd12596f8042": {
+   "cle": "Oliver Wyman | 2027 Consultant (Netherlands)",
+   "date": "2027-01-02",
+   "raison": "Rejected: position filled according to the official Marsh careers page.",
+   "retenue": false,
+   "score": 60,
+   "url": "careers.marsh.com/global/en/job/R_323327/OLIVER-WYMAN-2027-CONSULTANT-MFD-NETHERLANDS"
   },
   "cdd6933f062c": {
    "cle": "Airbus | Supply Chain & Quality Manager - Empennage",
@@ -6645,6 +6792,14 @@
    "score": 50,
    "url": "careers.bol.com/en/jobs/buyer-print-and-netwerk/9003601002"
   },
+  "e698345a61e9": {
+   "cle": "Philips | Demand Planner (Customer Demand Planner, Personal Health Benelux)",
+   "date": "2027-01-02",
+   "raison": "Rejected: requires excellent Dutch and 2-5 years of experience, and it is probably expired (a search result for the matching Best listing showed validity until 14/11/2026).",
+   "retenue": false,
+   "score": 40,
+   "url": "en.wizbii.com/company/philips/job/demand-planner-212"
+  },
   "e6ccddaf4f33": {
    "cle": "Siemens | Project Buyer Technical Equipment",
    "date": "2026-12-23",
@@ -6804,6 +6959,14 @@
    "retenue": false,
    "score": 50,
    "url": "mainfreight.com/en-nl/nl-careers/mdp-rotterdam"
+  },
+  "edcdac4fb452": {
+   "cle": "GoodLife Foods | Demand Planner",
+   "date": "2027-01-02",
+   "raison": "The 3–4 years of demand planning required are well above your profile.",
+   "retenue": false,
+   "score": 35,
+   "url": "freehire.me/jobs/demand-planner-goodlife-foods-fa3bkvax"
   },
   "eddcc458c1d9": {
    "cle": "Eight Advisory | Finance Transformation - Analyst",
